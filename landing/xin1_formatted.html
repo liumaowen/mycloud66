@@ -1,0 +1,2121 @@
+<!doctype html>
+<html lang="zh">
+
+<head>
+    <script type="text/javascript" src="https://v1.cnzz.com/z.js?id=1281446503&async=1"></script>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="x-dns-prefetch-control" content="on">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-touch-fullscreen" content="yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="email=no">
+    <meta name="theme-color" content="#16151B">
+    <link rel="shortcut icon" type="image/x-icon" href="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/91fuli_fav.ico">
+    <link rel="stylesheet" href="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/css/vendors.css">
+    <link rel="stylesheet" href="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/css/main_crdy.css?">
+    <link rel="stylesheet" href="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/css/iconfont.css">
+    <script>
+        window.IMG_CONFIG = {
+            cdn: "https://xxjspcdn1.nbzkyi.com/",
+            cdnpath: "jyfl/Land",
+            type: "91fuli"
+        }, window.__PERMANENT_DOMAIN__ = "永久域名:juzitv.vip";
+    </script>
+    <style>
+        .daily-date-tabs {
+            padding: 0 10px;
+            margin-bottom: 10px
+        }
+
+        .date-scroll {
+            display: flex;
+            overflow-x: auto;
+            gap: 10px;
+            padding: 5px 0;
+            scrollbar-width: none;
+            -ms-overflow-style: none
+        }
+
+        .date-scroll::-webkit-scrollbar {
+            display: none
+        }
+
+        .date-scroll span {
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--B3BEC1);
+            white-space: nowrap;
+            cursor: pointer;
+            transition: all .3s ease;
+            min-width: 40px;
+            text-align: center
+        }
+
+        .date-scroll span.active {
+            color: var(--24EE89)
+        }
+
+        .date-scroll span.today {
+            min-width: 15px
+        }
+
+        .daysends {
+            width: 100%;
+            padding: 0 10px
+        }
+
+        .daysends .swiper-slide {
+            width: auto;
+            flex-shrink: 0
+        }
+
+        .fixed-foot .ff-bd {
+            display: grid;
+            grid-template-columns: 1fr 1.7fr;
+            align-items: stretch;
+            min-height: 1.6rem;
+            padding: .1067rem;
+            border: none;
+            background: 0 0;
+            filter: none;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            gap: .1067rem
+        }
+
+        .fixed-foot .ff-bd.no-h5 {
+            grid-template-columns: 1fr
+        }
+
+        .fixed-foot .ff-bd .d-c {
+            padding: 0;
+            height: auto;
+            filter: none;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none
+        }
+
+        .fixed-foot .ff-bd .d-c.goH5 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+            background: #fff;
+            border: none;
+            text-decoration: none
+        }
+
+        .fixed-foot .ff-bd .d-c.goH5 .goH5-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: .8533rem;
+            padding: 0 .32rem;
+            background-color: #1a1a1a;
+            color: #fff;
+            border-radius: .1067rem;
+            font-size: .32rem;
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: none;
+            white-space: nowrap;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col {
+            display: flex;
+            align-items: center;
+            gap: .16rem;
+            padding: .16rem;
+            min-width: 0
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-a {
+            flex: 1 1 auto;
+            min-width: 0;
+            display: flex;
+            align-items: center;
+            gap: .1333rem
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-a img {
+            width: .64rem;
+            height: .64rem;
+            border-radius: .1067rem;
+            margin-right: 0;
+            flex-shrink: 0
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-a span {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: .04rem;
+            min-width: 0;
+            overflow: hidden
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-a span b {
+            color: var(--color-main-bg);
+            font-size: .32rem;
+            font-weight: 600;
+            margin-bottom: 0;
+            line-height: 1.3;
+            white-space: normal;
+            word-break: break-all
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-a span small {
+            color: var(--color-666);
+            font-size: .24rem;
+            font-weight: 400;
+            line-height: 1.2
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-b {
+            flex: 0 0 auto;
+            margin-left: auto;
+            display: flex;
+            align-items: center;
+            gap: .16rem
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-b a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 .32rem;
+            height: .8533rem;
+            line-height: .8533rem;
+            font-weight: 500;
+            cursor: pointer;
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            border-radius: .1067rem;
+            font-size: .2933rem;
+            white-space: nowrap;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-b span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: .5867rem;
+            height: .5867rem;
+            padding: 0;
+            color: var(--color-light);
+            cursor: pointer
+        }
+
+        .fixed-foot .ff-bd .d-c.right-col .f-b span i {
+            font-size: .32rem
+        }
+    </style>
+    <style id="encrypted-text-style">
+        [data-txt] {
+            font: inherit;
+            color: inherit
+        }
+
+        text-frag[data-txt] {
+            display: inline
+        }
+
+        html.text-lock [data-txt] {
+            visibility: hidden !important
+        }
+    </style>
+</head>
+
+<body data-page-action="download">
+    <div data-v-app="" id="app" style="height:100%">
+        <div class="page">
+            <header class="header iosLiteBtn" data-action="download">
+                <div class="head-search">
+                    <div class="hs-a"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/91fuli_logo.png" /></div>
+                    <div class="hs-b">
+                        <div class="sb-i"><input class="search-inputs" id="searchInput" /><i class="mvfont mv-search1"></i></div>
+                        <div class="swiper swiper-container swiper-initialized swiper-vertical swiper-autoheight swiper-ios swiper-container sb-t" style="line-height:1.3333rem">
+                            <div class="swiper-wrapper" style="height:.9867rem;transition-duration:0s;transform:translate3d(0,.0003rem,0);transition-delay:0s">
+                                <div class="swiper-slide swiper-slide-active" data-swiper-slide-index="13" style="height:.9867rem"><span data-txt="t0002"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hs-c"><a><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/vip2.svg" /> </a><a><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/ClockCircleFilled.svg" /></a></div>
+                </div>
+                <div class="head-menu">
+                    <div class="hm-a" id="headNav"></div>
+                    <div class="hm-b"><i class="mvfont mv-search1"></i></div>
+                </div>
+            </header>
+            <main class="main iosLiteBtn" data-action="download">
+                <div class="swiper swiper-initialized swiper-horizontal swiper-autoheight swiper-ios">
+                    <div class="swiper-wrapper" style="height:100%;transform:translate3d(0,0,0)">
+                        <div class="swiper-slide swiper-slide-active">
+                            <div class="van-pull-refresh">
+                                <div class="van-pull-refresh__track" style="transition-duration:0s">
+                                    <div class="van-pull-refresh__head"></div>
+                                    <div class="web-col">
+                                        <nav class="i-m-b">
+                                            <div class="e-row">
+                                                <div class="er-c">
+                                                    <div class="ct-z">
+                                                        <div class="ctz-a">
+                                                            <div class="za-l">
+                                                                <div class="zal-bd">
+                                                                    <div class="l-a"><b data-txt="t0003"></b><span data-txt="t0004"></span></div>
+                                                                    <div class="l-b"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/ztu_1.png" /><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/ztu_2.png" /><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/ztu_3.png" /><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/ztu_4.png" /></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="za-r">
+                                                                <div class="zar-bd">
+                                                                    <div class="r-a" data-txt="t0005"></div>
+                                                                    <div class="r-b"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/ztu_5.png" /><span data-txt="t0006"></span></div>
+                                                                    <div class="r-c" data-txt="t0007"></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="ctz-b">
+                                                            <div class="item"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/md_video.svg" /><span><b data-txt="t0008"></b><small data-txt="t0009"></small></span></div>
+                                                            <div class="item"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/md_theme.svg" /><span><b data-txt="t0010"></b><small data-txt="t0011"></small></span></div>
+                                                            <div class="item"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/md_model.svg" /><span><b data-txt="t0012"></b><small data-txt="t0013"></small></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper swiper-initialized swiper-horizontal swiper-ios swiper-backface-hidden">
+                                                        <div class="swiper-wrapper">
+                                                            <div class="swiper-slide swiper-slide-active" style="width:9.44rem;max-width:405px">
+                                                                <div class="ct-b" id="tagAd"></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="er-f">
+                                                    <div class="rf-page swiper-scrollbar-horizontal">
+                                                        <div class="swiper-scrollbar-drag" style="transform:translate3d(0,0,0);width:.28rem"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </nav>
+                                    </div>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0014"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="daily-date-tabs">
+                                            <div class="date-scroll"><span class="active today" data-txt="t0016"></span><span class="" data-txt="t0017"></span><span class="" data-txt="t0018"></span><span class="" data-txt="t0019"></span><span class="" data-txt="t0020"></span><span class="" data-txt="t0021"></span><span class="" data-txt="t0022"></span></div>
+                                        </div>
+                                        <div class="mc-b" id="meirifangsong">
+                                            <div class="swiper swiper-initialized swiper-horizontal swiper-ios daysends no-swipe swiper-backface-hidden">
+                                                <div class="swiper-wrapper" style="cursor:grab">
+                                                    <div class="swiper-slide swiper-slide-active" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a1.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-a"></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0023"></text-frag></span><span data-txt="t0024"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0025"></text-frag><span data-txt="t0026"></span><span data-txt="t0027"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide swiper-slide-next" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a2.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0030"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0031"></text-frag><span data-txt="t0032"></span><span data-txt="t0027"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a3.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                    <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0034"></text-frag></span><span data-txt="t0035"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0036"></text-frag><span data-txt="t0037"></span><span data-txt="t0038"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a4.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                    <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0039"></text-frag></span><span data-txt="t0040"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0041"></text-frag><span data-txt="t0032"></span><span data-txt="t0042"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a5.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                    <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0043"></text-frag></span><span data-txt="t0044"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0045"></text-frag><span data-txt="t0046"></span><span data-txt="t0027"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a6.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                    <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0047"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0048"></text-frag><span data-txt="t0032"></span><span data-txt="t0049"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a7.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                    <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0050"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0051"></text-frag><span data-txt="t0032"></span><span data-txt="t0042"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a8.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0052"></text-frag></span><span data-txt="t0053"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0054"></text-frag><span data-txt="t0055"></span><span data-txt="t0027"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a9.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0057"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0058"></text-frag><span data-txt="t0046"></span><span data-txt="t0027"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="width:4.8rem;margin-right:.2667rem">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/a10.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                    <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0059"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0060"></text-frag><span data-txt="t0046"></span><span data-txt="t0042"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </nav>
+                                    <div class="hot-collection-container mv-t-c" data-v-26b6df07="" data-v-ef9feaff="">
+                                        <div class="hot-collection-header mc-a" data-v-26b6df07="">
+                                            <div class="hot-collection-header-title a-l" data-v-26b6df07=""><span data-txt="t0061" data-v-26b6df07=""></span></div>
+                                            <div class="hot-collection-header-right a-r" data-v-26b6df07=""><span data-v-26b6df07=""><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3" data-v-26b6df07=""></i></span></div>
+                                        </div>
+                                        <div class="hot-collection-content" data-v-26b6df07="">
+                                            <div class="hot-collection-content-item" data-v-26b6df07="">
+                                                <div class="hot-collection-content-item-primary-img" data-v-26b6df07=""><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/b1.jpg.js" data-v-26b6df07="" /></div>
+                                                <div class="hot-collection-content-item-desc" data-v-26b6df07="">
+                                                    <div class="hot-collection-content-item-desc-title" data-v-26b6df07=""><span data-txt="t0062" data-v-26b6df07=""></span></div>
+                                                    <div class="hot-collection-content-item-desc-info" data-v-26b6df07=""><span data-txt="t0063" data-v-26b6df07=""></span><span data-txt="t0064" data-v-26b6df07=""></span><span data-txt="t0065" data-v-26b6df07=""></span></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="hot-collection-content-item-gradient" data-v-26b6df07="" style="background:linear-gradient(rgba(54,38,46,0) 0,#52313a 24.54%)"></div>
+                                        <div class="hot-collection-carousel" data-v-26b6df07="">
+                                            <div class="focus-area-indicator" data-v-26b6df07=""></div>
+                                            <div class="hot-collection-carousel-container" data-v-26b6df07="">
+                                                <div class="hot-collection-carousel-item" data-v-26b6df07="" style="width:2.1859rem;height:1.2262rem;transition:width .4s ease-out,height .4s ease-out">
+                                                    <div class="hot-collection-carousel-item-img" data-v-26b6df07=""><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/b1.jpg.js" data-v-26b6df07="" /><text-frag data-txt="t0066"></text-frag></div>
+                                                </div>
+                                                <div class="hot-collection-carousel-item" data-v-26b6df07="" style="width:1.6rem;height:.9067rem;transition:width .4s ease-out,height .4s ease-out">
+                                                    <div class="hot-collection-carousel-item-img" data-v-26b6df07=""><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/b2.jpg.js" data-v-26b6df07="" /><text-frag data-txt="t0066"></text-frag></div>
+                                                </div>
+                                                <div class="hot-collection-carousel-item" data-v-26b6df07="" style="width:1.6rem;height:.9067rem;transition:width .4s ease-out,height .4s ease-out">
+                                                    <div class="hot-collection-carousel-item-img" data-v-26b6df07=""><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/b3.jpg.js" data-v-26b6df07="" /><text-frag data-txt="t0066"></text-frag></div>
+                                                </div>
+                                                <div class="hot-collection-carousel-item" data-v-26b6df07="" style="width:1.6rem;height:.9067rem;transition:width .4s ease-out,height .4s ease-out">
+                                                    <div class="hot-collection-carousel-item-img" data-v-26b6df07=""><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/b4.jpg.js" data-v-26b6df07="" /><text-frag data-txt="t0066"></text-frag></div>
+                                                </div>
+                                                <div class="hot-collection-carousel-item" data-v-26b6df07="" style="width:1.6rem;height:.9067rem;transition:width .4s ease-out,height .4s ease-out">
+                                                    <div class="hot-collection-carousel-item-img" data-v-26b6df07=""><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/b5.jpg.js" data-v-26b6df07="" /><text-frag data-txt="t0066"></text-frag></div>
+                                                </div>
+                                                <div class="hot-collection-carousel-item" data-v-26b6df07="" style="width:1.6rem;height:.9067rem;transition:width .4s ease-out,height .4s ease-out">
+                                                    <div class="hot-collection-carousel-item-img" data-v-26b6df07=""><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/b6.jpg.js" data-v-26b6df07="" /><text-frag data-txt="t0066"></text-frag></div>
+                                                </div>
+                                                <div class="hot-collection-carousel-item" data-v-26b6df07="" style="width:1.6rem;height:.9067rem;transition:width .4s ease-out,height .4s ease-out">
+                                                    <div class="hot-collection-carousel-item-img" data-v-26b6df07=""><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/b7.jpg.js" data-v-26b6df07="" /><text-frag data-txt="t0066"></text-frag></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <nav class="qygf">
+                                        <div class="f-t"><span data-txt="t0067"></span></div>
+                                        <div class="f-c">
+                                            <nav class="mv-t-c">
+                                                <div class="mc-b">
+                                                    <nav class="mv-t-l" id="qygf">
+                                                        <div class="m-b">
+                                                            <div class="item video-grid-item">
+                                                                <div class="i-a">
+                                                                    <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/c1.jpg.js" /></div>
+                                                                    <div class="ia-b">
+                                                                        <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                        <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                        <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0068"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="i-b">
+                                                                    <div class="ib-a"></div>
+                                                                    <div class="ib-b"><text-frag data-txt="t0069"></text-frag><span data-txt="t0070"></span><span data-txt="t0038"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="item video-grid-item">
+                                                                <div class="i-a">
+                                                                    <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/c2.jpg.js" /></div>
+                                                                    <div class="ia-b">
+                                                                        <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                        <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                        <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0039"></text-frag></span><span data-txt="t0071"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="i-b">
+                                                                    <div class="ib-a"></div>
+                                                                    <div class="ib-b"><text-frag data-txt="t0072"></text-frag><span data-txt="t0037"></span><span data-txt="t0038"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="item video-grid-item">
+                                                                <div class="i-a">
+                                                                    <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/c3.jpg.js" /></div>
+                                                                    <div class="ia-b">
+                                                                        <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                        <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                        <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0073"></text-frag></span><span data-txt="t0074"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="i-b">
+                                                                    <div class="ib-a"></div>
+                                                                    <div class="ib-b"><text-frag data-txt="t0075"></text-frag><span data-txt="t0037"></span><span data-txt="t0038"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="item video-grid-item">
+                                                                <div class="i-a">
+                                                                    <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/c4.jpg.js" /></div>
+                                                                    <div class="ia-b">
+                                                                        <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                        <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0076"></text-frag></span><span data-txt="t0077"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="i-b">
+                                                                    <div class="ib-a"></div>
+                                                                    <div class="ib-b"><text-frag data-txt="t0078"></text-frag><span data-txt="t0079"></span><span data-txt="t0038"></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </nav>
+                                                </div>
+                                            </nav>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0080"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0067"></text-frag><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b" id="rqns">
+                                            <div class="swiper swiper-initialized swiper-horizontal swiper-ios rqns no-swipe">
+                                                <div class="swiper-wrapper" style="cursor:grab;transform:translate3d(0,0,0)">
+                                                    <div class="swiper-slide swiper-slide-active" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d1.jpg.js" /><span data-txt="t0081"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0083"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0085"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0087"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0089"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide swiper-slide-next" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d2.jpg.js" /><span data-txt="t0090"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0091"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0092"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0093"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0094"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d3.jpg.js" /><span data-txt="t0095"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0096"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0097"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0087"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0094"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d4.jpg.js" /><span data-txt="t0098"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0099"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0100"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0101"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0085"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d5.jpg.js" /><span data-txt="t0102"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0039"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0103"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0087"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0085"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d6.jpg.js" /><span data-txt="t0104"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0039"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0097"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0105"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0085"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d7.jpg.js" /><span data-txt="t0106"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0107"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0097"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0105"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0108"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d8.jpg.js" /><span data-txt="t0109"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0110"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0097"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0105"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0100"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d9.jpg.js" /><span data-txt="t0111"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0112"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0100"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0087"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0085"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="swiper-slide" style="margin-right:.2667rem">
+                                                        <div class="rq-item">
+                                                            <div class="l-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/d10.jpg.js" /><span data-txt="t0113"></span></div>
+                                                            <div class="l-r">
+                                                                <div class="r-bd">
+                                                                    <div class="rd-a"><text-frag data-txt="t0082"></text-frag><span data-txt="t0114"></span></div>
+                                                                    <div class="rd-b"><span><text-frag data-txt="t0084"></text-frag><b data-txt="t0115"></b> </span><span><text-frag data-txt="t0086"></text-frag><b data-txt="t0116"></b> </span><span><text-frag data-txt="t0088"></text-frag><b data-txt="t0094"></b></span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0117"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i> </span><span class="un"><i class="mvfont mv-Left3"></i> </span><span class=""><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b">
+                                            <div class="jxzq" id="jxzq">
+                                                <div class="jx-l">
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/e1.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0057"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0118"></text-frag><span data-txt="t0046"></span><span data-txt="t0027"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/e2.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0043"></text-frag></span><span data-txt="t0044"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0119"></text-frag><span data-txt="t0046"></span><span data-txt="t0027"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/e3.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0059"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0120"></text-frag><span data-txt="t0046"></span><span data-txt="t0042"></span></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="jx-r">
+                                                    <div class="hotShortPlay">
+                                                        <div class="hsp-a"><span data-txt="t0121"></span><svg fill="none" height="13" viewbox="0 0 94 13" width="94" xmlns="http://www.w3.org/2000/svg">
+                                                                <path d="M2.80371 11.7844C3.39596 11.1874 6.93459 11.2303 7.50977 11.8097L7.87695 12.1799L7.49902 12.5607C6.90665 13.1578 3.36295 13.1372 2.78809 12.5578L2.41211 12.1799L2.80371 11.7844ZM1.40332 8.88006C2.01106 8.2675 3.3756 8.64924 4.43066 9.71306L5.10352 10.3918L4.71582 10.7834C4.10799 11.396 2.74532 11.0443 1.69043 9.98064L1.00195 9.28533L1.40332 8.88006ZM0.401367 5.85076C1.00913 5.23827 2.37367 5.61997 3.42871 6.68377L4.10156 7.36248L3.71387 7.75408C3.10606 8.36677 1.7434 8.01502 0.688477 6.95135L0 6.25603L0.401367 5.85076ZM0.401367 2.82244C1.00905 2.20971 2.37358 2.59058 3.42871 3.65447L4.10156 4.33318L3.71387 4.72478C3.10608 5.33754 1.74343 4.98575 0.688477 3.92205L0 3.22674L0.401367 2.82244ZM2.12402 0.0392362C2.82924 -0.210552 3.81013 0.759358 4.30469 2.17888L4.62012 3.08416L4.16992 3.24334C3.46461 3.49316 2.47495 2.55034 1.98047 1.13103L1.6582 0.204275L2.12402 0.0392362Z" fill="#F9DFA4"></path>
+                                                                <path d="M91.1963 11.7844C90.604 11.1874 87.0654 11.2303 86.4902 11.8097L86.123 12.1799L86.501 12.5607C87.0934 13.1578 90.637 13.1372 91.2119 12.5578L91.5879 12.1799L91.1963 11.7844ZM92.5967 8.88006C91.9889 8.2675 90.6244 8.64924 89.5693 9.71306L88.8965 10.3918L89.2842 10.7834C89.892 11.396 91.2547 11.0443 92.3096 9.98064L92.998 9.28533L92.5967 8.88006ZM93.5986 5.85076C92.9909 5.23827 91.6263 5.61997 90.5713 6.68377L89.8984 7.36248L90.2861 7.75408C90.8939 8.36677 92.2566 8.01502 93.3115 6.95135L94 6.25603L93.5986 5.85076ZM93.5986 2.82244C92.9909 2.20971 91.6264 2.59058 90.5713 3.65447L89.8984 4.33318L90.2861 4.72478C90.8939 5.33754 92.2566 4.98575 93.3115 3.92205L94 3.22674L93.5986 2.82244ZM91.876 0.0392362C91.1708 -0.210552 90.1899 0.759358 89.6953 2.17888L89.3799 3.08416L89.8301 3.24334C90.5354 3.49316 91.525 2.55034 92.0195 1.13103L92.3418 0.204275L91.876 0.0392362Z" fill="#F9DFA4"></path>
+                                                            </svg></div>
+                                                        <div class="hsp-b" id="jxzq-duanju">
+                                                            <div class="sitem">
+                                                                <div class="i-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/e5.jpg.js" /></div>
+                                                                <div class="i-r"><span data-txt="t0122"></span><small data-txt="t0123"></small></div>
+                                                            </div>
+                                                            <div class="sitem">
+                                                                <div class="i-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/e6.jpg.js" /></div>
+                                                                <div class="i-r"><span data-txt="t0124"></span><small data-txt="t0125"></small></div>
+                                                            </div>
+                                                            <div class="sitem">
+                                                                <div class="i-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/e7.jpg.js" /></div>
+                                                                <div class="i-r"><span data-txt="t0126"></span><small data-txt="t0127"></small></div>
+                                                            </div>
+                                                            <div class="sitem">
+                                                                <div class="i-l"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/e8.jpg.js" /></div>
+                                                                <div class="i-r"><span data-txt="t0128"></span><small data-txt="t0127"></small></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="hsp-c"><a data-txt="t0129"></a></div>
+                                                    </div>
+                                                    <div class="item">
+                                                        <div class="item video-grid-item">
+                                                            <div class="i-a">
+                                                                <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/e4.jpg.js" /></div>
+                                                                <div class="ia-b">
+                                                                    <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                    <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                    <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0039"></text-frag></span><span data-txt="t0130"></span></div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="i-b">
+                                                                <div class="ib-a"></div>
+                                                                <div class="ib-b"><text-frag data-txt="t0131"></text-frag><span data-txt="t0046"></span><span data-txt="t0049"></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0132"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i> </span><span class="un"><i class="mvfont mv-Left3"></i> </span><span class=""><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b">
+                                            <div class="swiper swiper-initialized swiper-horizontal swiper-ios no-swipe swiper-backface-hidden">
+                                                <div class="swiper-wrapper">
+                                                    <div class="swiper-slide swiper-slide-active" style="width:10.4rem">
+                                                        <nav class="mv-t-l" id="zuixin">
+                                                            <div class="m-b pad-b0">
+                                                                <div class="item video-grid-item">
+                                                                    <div class="i-a">
+                                                                        <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/f1.jpg.js" /></div>
+                                                                        <div class="ia-b">
+                                                                            <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                            <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0057"></span></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="i-b">
+                                                                        <div class="ib-a"></div>
+                                                                        <div class="ib-b"><text-frag data-txt="t0118"></text-frag><span data-txt="t0046"></span><span data-txt="t0027"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="item video-grid-item">
+                                                                    <div class="i-a">
+                                                                        <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/f2.jpg.js" /></div>
+                                                                        <div class="ia-b">
+                                                                            <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                            <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                            <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0043"></text-frag></span><span data-txt="t0044"></span></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="i-b">
+                                                                        <div class="ib-a"></div>
+                                                                        <div class="ib-b"><text-frag data-txt="t0119"></text-frag><span data-txt="t0046"></span><span data-txt="t0027"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="item video-grid-item">
+                                                                    <div class="i-a">
+                                                                        <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/f3.jpg.js" /></div>
+                                                                        <div class="ia-b">
+                                                                            <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                            <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                            <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0133"></text-frag></span><span data-txt="t0134"></span></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="i-b">
+                                                                        <div class="ib-a"></div>
+                                                                        <div class="ib-b"><text-frag data-txt="t0135"></text-frag><span data-txt="t0136"></span><span data-txt="t0027"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="item video-grid-item">
+                                                                    <div class="i-a">
+                                                                        <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/f4.jpg.js" /></div>
+                                                                        <div class="ia-b">
+                                                                            <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                            <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                            <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0059"></span></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="i-b">
+                                                                        <div class="ib-a"></div>
+                                                                        <div class="ib-b"><text-frag data-txt="t0120"></text-frag><span data-txt="t0046"></span><span data-txt="t0042"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="item video-grid-item">
+                                                                    <div class="i-a">
+                                                                        <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/f5.jpg.js" /></div>
+                                                                        <div class="ia-b">
+                                                                            <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                            <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                            <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0039"></text-frag></span><span data-txt="t0130"></span></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="i-b">
+                                                                        <div class="ib-a"></div>
+                                                                        <div class="ib-b"><text-frag data-txt="t0131"></text-frag><span data-txt="t0046"></span><span data-txt="t0049"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="item video-grid-item">
+                                                                    <div class="i-a">
+                                                                        <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/f6.jpg.js" /></div>
+                                                                        <div class="ia-b">
+                                                                            <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                            <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                            <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0137"></span></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="i-b">
+                                                                        <div class="ib-a" data-txt="t0138"></div>
+                                                                        <div class="ib-b"><text-frag data-txt="t0139"></text-frag><span data-txt="t0046"></span><span data-txt="t0140"></span></div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </nav>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0141"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b">
+                                            <nav class="mv-t-l">
+                                                <div class="m-b pad-b0" id="chigua">
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/g1.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0057"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0142"></text-frag><span data-txt="t0136"></span><span data-txt="t0027"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/g2.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0043"></text-frag></span><span data-txt="t0044"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0143"></text-frag><span data-txt="t0144"></span><span data-txt="t0027"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/g3.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0145"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0146"></text-frag><span data-txt="t0046"></span><span data-txt="t0027"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/g4.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0147"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0148"></text-frag><span data-txt="t0032"></span><span data-txt="t0027"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/g5.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0147"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0148"></text-frag><span data-txt="t0032"></span><span data-txt="t0027"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/g6.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0030"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0031"></text-frag><span data-txt="t0032"></span><span data-txt="t0027"></span></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mc-c"><span><text-frag data-txt="t0149"></text-frag><i class="mvfont mv-right2"></i> </span><span><i class="mvfont mv-hyh2"></i><text-frag data-txt="t0150"></text-frag></span></div>
+                                            </nav>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0151"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b">
+                                            <nav class="mv-t-l" id="toupai">
+                                                <div class="m-b pad-b0">
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/h1.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0059"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0120"></text-frag><span data-txt="t0046"></span><span data-txt="t0042"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/h2.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0059"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0152"></text-frag><span data-txt="t0136"></span><span data-txt="t0042"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/h3.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0039"></text-frag></span><span data-txt="t0040"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0153"></text-frag><span data-txt="t0032"></span><span data-txt="t0042"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/h4.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0050"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0154"></text-frag><span data-txt="t0032"></span><span data-txt="t0042"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/h5.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0155"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0156"></text-frag><span data-txt="t0157"></span><span data-txt="t0042"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/h6.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0158"></text-frag></span><span data-txt="t0159"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0160"></text-frag><span data-txt="t0026"></span><span data-txt="t0042"></span></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mc-c"><span><text-frag data-txt="t0149"></text-frag><i class="mvfont mv-right2"></i> </span><span><i class="mvfont mv-hyh2"></i><text-frag data-txt="t0150"></text-frag></span></div>
+                                            </nav>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0161"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b">
+                                            <nav class="mv-t-l" id="chuanmei">
+                                                <div class="m-b pad-b0">
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/i1.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0162"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0163"></text-frag><span data-txt="t0032"></span><span data-txt="t0038"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/i2.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0164"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0165"></text-frag><span data-txt="t0157"></span><span data-txt="t0038"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/i3.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0166"></text-frag></span><span data-txt="t0167"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0168"></text-frag><span data-txt="t0026"></span><span data-txt="t0038"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/i4.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0039"></text-frag></span><span data-txt="t0169"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0170"></text-frag><span data-txt="t0026"></span><span data-txt="t0038"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/i5.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0171"></text-frag></span><span data-txt="t0172"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0173"></text-frag><span data-txt="t0026"></span><span data-txt="t0038"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/i6.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0167"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0174"></text-frag><span data-txt="t0026"></span><span data-txt="t0038"></span></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mc-c"><span><text-frag data-txt="t0149"></text-frag><i class="mvfont mv-right2"></i> </span><span><i class="mvfont mv-hyh2"></i><text-frag data-txt="t0150"></text-frag></span></div>
+                                            </nav>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0175"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b">
+                                            <nav class="mv-t-l" id="rihan">
+                                                <div class="m-b pad-b0">
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/j1.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0137"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0139"></text-frag><span data-txt="t0046"></span><span data-txt="t0140"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/j2.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0176"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0177"></text-frag><span data-txt="t0032"></span><span data-txt="t0140"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/j3.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0029"></text-frag></span><span data-txt="t0178"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0179"></text-frag><span data-txt="t0157"></span><span data-txt="t0140"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/j4.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0110"></text-frag></span><span data-txt="t0180"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0181"></text-frag><span data-txt="t0157"></span><span data-txt="t0140"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/j5.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0085"></text-frag></span><span data-txt="t0182"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0183"></text-frag><span data-txt="t0026"></span><span data-txt="t0140"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/j6.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0184"></text-frag></span><span data-txt="t0185"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0186"></text-frag><span data-txt="t0026"></span><span data-txt="t0140"></span></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mc-c"><span><text-frag data-txt="t0149"></text-frag><i class="mvfont mv-right2"></i> </span><span><i class="mvfont mv-hyh2"></i><text-frag data-txt="t0150"></text-frag></span></div>
+                                            </nav>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0187"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b">
+                                            <nav class="mv-t-l" id="oumei">
+                                                <div class="m-b pad-b0">
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/k1.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0188"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0189"></text-frag><span data-txt="t0046"></span><span data-txt="t0190"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/k2.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s1080P" data-txt="t0033"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0191"></text-frag></span><span data-txt="t0192"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0193"></text-frag><span data-txt="t0194"></span><span data-txt="t0190"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/k3.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0195"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0196"></text-frag><span data-txt="t0046"></span><span data-txt="t0190"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/k4.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0197"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0198"></text-frag><span data-txt="t0032"></span><span data-txt="t0190"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/k5.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0199"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0200"></text-frag><span data-txt="t0157"></span><span data-txt="t0190"></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="item video-grid-item">
+                                                        <div class="i-a">
+                                                            <div class="ia-a"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/k6.jpg.js" /></div>
+                                                            <div class="ia-b">
+                                                                <div class="b-c"><i class="mvfont mv-chupeng"></i></div>
+                                                                <div class="b-a"><span class="a-p s720P" data-txt="t0028"></span></div>
+                                                                <div class="b-b"><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span data-txt="t0201"></span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="i-b">
+                                                            <div class="ib-a"></div>
+                                                            <div class="ib-b"><text-frag data-txt="t0202"></text-frag><span data-txt="t0026"></span><span data-txt="t0190"></span></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mc-c"><span><text-frag data-txt="t0149"></text-frag><i class="mvfont mv-right2"></i> </span><span><i class="mvfont mv-hyh2"></i><text-frag data-txt="t0150"></text-frag></span></div>
+                                            </nav>
+                                        </div>
+                                    </nav>
+                                    <nav class="mv-t-c">
+                                        <div class="mc-a">
+                                            <div class="a-l"><span data-txt="t0203"></span></div>
+                                            <div class="a-r"><span><text-frag data-txt="t0015"></text-frag><i class="mvfont mv-right3"></i></span></div>
+                                        </div>
+                                        <div class="mc-b" style="margin-top:.4rem">
+                                            <ul class="bbs-list hwcg" id="shequ">
+                                                <li>
+                                                    <div class="i-a">
+                                                        <div class="a-l"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/91fuli_logo.png" />
+                                                            <div class="l-n">
+                                                                <h3 data-txt="t0001"></h3><span data-txt="t0204"></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="a-r"><span data-txt="t0205"></span><span data-txt="t0206"></span></div>
+                                                    </div>
+                                                    <div class="i-b"></div>
+                                                    <div class="i-c pic3">
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/l1.jpg.js" /></div>
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/l2.jpg.js" /></div>
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/l3.jpg.js" />
+                                                            <div class="i-img"><span><i class="mvfont mv-tuji1"></i><text-frag data-txt="t0207"></text-frag></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="i-d">
+                                                        <div class="d-x"><span><i class="mvfont mv-pinglun"></i><text-frag data-txt="t0056"></text-frag></span><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span><i class="mvfont mv-like"></i><text-frag data-txt="t0056"></text-frag></span></div>
+                                                        <div class="d-x"><span><i class="mvfont mv-kan"></i><text-frag data-txt="t0208"></text-frag></span></div>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="i-a">
+                                                        <div class="a-l"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/91fuli_logo.png" />
+                                                            <div class="l-n">
+                                                                <h3 data-txt="t0001"></h3><span data-txt="t0204"></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="a-r"><span data-txt="t0205"></span><span data-txt="t0206"></span></div>
+                                                    </div>
+                                                    <div class="i-b"></div>
+                                                    <div class="i-c pic3">
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/m1.jpg.js" /></div>
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/m2.jpg.js" /></div>
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/m3.jpg.js" />
+                                                            <div class="i-img"><span><i class="mvfont mv-tuji1"></i><text-frag data-txt="t0209"></text-frag></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="i-d">
+                                                        <div class="d-x"><span><i class="mvfont mv-pinglun"></i><text-frag data-txt="t0056"></text-frag></span><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span><i class="mvfont mv-like"></i><text-frag data-txt="t0056"></text-frag></span></div>
+                                                        <div class="d-x"><span><i class="mvfont mv-kan"></i><text-frag data-txt="t0208"></text-frag></span></div>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="i-a">
+                                                        <div class="a-l"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/91fuli_logo.png" />
+                                                            <div class="l-n">
+                                                                <h3 data-txt="t0001"></h3><span data-txt="t0204"></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="a-r"><span data-txt="t0205"></span><span data-txt="t0206"></span></div>
+                                                    </div>
+                                                    <div class="i-b"></div>
+                                                    <div class="i-c pic3">
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/n1.jpg.js" /></div>
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/n2.jpg.js" /></div>
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/n3.jpg.js" />
+                                                            <div class="i-img"><span><i class="mvfont mv-tuji1"></i><text-frag data-txt="t0210"></text-frag></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="i-d">
+                                                        <div class="d-x"><span><i class="mvfont mv-pinglun"></i><text-frag data-txt="t0056"></text-frag></span><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span><i class="mvfont mv-like"></i><text-frag data-txt="t0056"></text-frag></span></div>
+                                                        <div class="d-x"><span><i class="mvfont mv-kan"></i><text-frag data-txt="t0208"></text-frag></span></div>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="i-a">
+                                                        <div class="a-l"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/91fuli_logo.png" />
+                                                            <div class="l-n">
+                                                                <h3 data-txt="t0001"></h3><span data-txt="t0211"></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="a-r"><span data-txt="t0205"></span><span data-txt="t0206"></span></div>
+                                                    </div>
+                                                    <div class="i-b"></div>
+                                                    <div class="i-c pic3">
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/o1.jpg.js" /></div>
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/o2.jpg.js" /></div>
+                                                        <div class="item"><img data-encrypted-src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/cryptedImg/o3.jpg.js" />
+                                                            <div class="i-img"><span><i class="mvfont mv-tuji1"></i><text-frag data-txt="t0212"></text-frag></span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="i-d">
+                                                        <div class="d-x"><span><i class="mvfont mv-pinglun"></i><text-frag data-txt="t0056"></text-frag></span><span><i class="mvfont mv-zan"></i><text-frag data-txt="t0056"></text-frag></span><span><i class="mvfont mv-like"></i><text-frag data-txt="t0056"></text-frag></span></div>
+                                                        <div class="d-x"><span><i class="mvfont mv-kan"></i><text-frag data-txt="t0208"></text-frag></span></div>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <footer class="footer">
+                <div class="p-foot"><a class="downloadBtn" data-action="download" href="javascript:;"><i class="mvfont mv-home1"></i><text-frag data-txt="t0213"></text-frag></a><a aria-current="page" class="downloadBtn router-link-active router-link-exact-active active" data-action="download" href="javascript:;"><i class="mvfont mv-video"></i><text-frag data-txt="t0214"></text-frag></a><a class="downloadBtn" data-action="download" href="javascript:;"><i class="mvfont mv-bbs"></i><text-frag data-txt="t0203"></text-frag></a><a class="downloadBtn" data-action="download" href="javascript:;"><i class="mvfont mv-piazz"></i><text-frag data-txt="t0215"></text-frag></a><a class="downloadBtn" data-action="download" href="javascript:;"><i class="mvfont mv-my"></i><text-frag data-txt="t0216"></text-frag></a></div>
+            </footer>
+        </div>
+    </div>
+    <div class="fixed-suggestion">
+        <div class="fs iosLiteBtn" data-action="download"><svg fill="none" height="20" viewbox="0 0 21 20" width="21" xmlns="http://www.w3.org/2000/svg">
+                <g filter="url(#filter0_d_2805_23292)">
+                    <path d="M16.125 1.25H4.875C4.18555 1.25 3.625 1.81055 3.625 2.5V17.5C3.625 18.1895 4.18555 18.75 4.875 18.75H16.125C16.8145 18.75 17.375 18.1895 17.375 17.5V2.5C17.375 1.81055 16.8145 1.25 16.125 1.25ZM15.9688 17.3437H5.03125V2.65625H15.9688V17.3437ZM9.71875 15.3125C9.71875 15.5197 9.80106 15.7184 9.94757 15.8649C10.0941 16.0114 10.2928 16.0937 10.5 16.0937C10.7072 16.0937 10.9059 16.0114 11.0524 15.8649C11.1989 15.7184 11.2812 15.5197 11.2812 15.3125C11.2812 15.1053 11.1989 14.9066 11.0524 14.7601C10.9059 14.6136 10.7072 14.5312 10.5 14.5312C10.2928 14.5312 10.0941 14.6136 9.94757 14.7601C9.80106 14.9066 9.71875 15.1053 9.71875 15.3125Z" fill="url(#paint0_linear_ios)"></path>
+                </g>
+                <defs>
+                    <filter color-interpolation-filters="sRGB" filterunits="userSpaceOnUse" height="18.5" id="filter0_d_2805_23292" width="13.75" x="3.625" y="1.25">
+                        <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                        <fecolormatrix in="SourceAlpha" result="hardAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"></fecolormatrix>
+                        <feoffset dy="1"></feoffset>
+                        <fecomposite in2="hardAlpha" operator="out"></fecomposite>
+                        <fecolormatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"></fecolormatrix>
+                        <feblend in2="BackgroundImageFix" mode="normal" result="effect1_dropShadow_2805_23292"></feblend>
+                        <feblend in="SourceGraphic" in2="effect1_dropShadow_2805_23292" mode="normal" result="shape"></feblend>
+                    </filter>
+                    <lineargradient gradientunits="userSpaceOnUse" id="paint0_linear_ios" x1="10.5" x2="10.5" y1="1.25" y2="18.75">
+                        <stop stop-color="var(--color-primary)"></stop>
+                        <stop offset="1" stop-color="var(--color-linear)"></stop>
+                    </lineargradient>
+                </defs>
+            </svg> <span data-txt="t0217"></span></div>
+        <div class="fs iosLiteBtn" data-action="download"><svg fill="none" height="20" viewbox="0 0 21 20" width="21" xmlns="http://www.w3.org/2000/svg">
+                <g filter="url(#filter0_d_2805_23293)">
+                    <path d="M16.125 1.25H4.875C4.18555 1.25 3.625 1.81055 3.625 2.5V17.5C3.625 18.1895 4.18555 18.75 4.875 18.75H16.125C16.8145 18.75 17.375 18.1895 17.375 17.5V2.5C17.375 1.81055 16.8145 1.25 16.125 1.25ZM15.9688 17.3437H5.03125V2.65625H15.9688V17.3437ZM9.71875 15.3125C9.71875 15.5197 9.80106 15.7184 9.94757 15.8649C10.0941 16.0114 10.2928 16.0937 10.5 16.0937C10.7072 16.0937 10.9059 16.0114 11.0524 15.8649C11.1989 15.7184 11.2812 15.5197 11.2812 15.3125C11.2812 15.1053 11.1989 14.9066 11.0524 14.7601C10.9059 14.6136 10.7072 14.5312 10.5 14.5312C10.2928 14.5312 10.0941 14.6136 9.94757 14.7601C9.80106 14.9066 9.71875 15.1053 9.71875 15.3125Z" fill="url(#paint0_linear_and2)"></path>
+                </g>
+                <defs>
+                    <filter color-interpolation-filters="sRGB" filterunits="userSpaceOnUse" height="18.5" id="filter0_d_2805_23293" width="13.75" x="3.625" y="1.25">
+                        <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                        <fecolormatrix in="SourceAlpha" result="hardAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"></fecolormatrix>
+                        <feoffset dy="1"></feoffset>
+                        <fecomposite in2="hardAlpha" operator="out"></fecomposite>
+                        <fecolormatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"></fecolormatrix>
+                        <feblend in2="BackgroundImageFix" mode="normal" result="effect1_dropShadow_2805_23293"></feblend>
+                        <feblend in="SourceGraphic" in2="effect1_dropShadow_2805_23293" mode="normal" result="shape"></feblend>
+                    </filter>
+                    <lineargradient gradientunits="userSpaceOnUse" id="paint0_linear_and2" x1="10.5" x2="10.5" y1="1.25" y2="18.75">
+                        <stop stop-color="var(--color-primary)"></stop>
+                        <stop offset="1" stop-color="var(--color-linear)"></stop>
+                    </lineargradient>
+                </defs>
+            </svg> <span data-txt="t0218"></span></div>
+    </div>
+    <div class="fixed-foot">
+        <div class="ff-bd "><a class="d-c goH5" data-action="h5">
+                <div class="goH5-btn" data-txt="t0219"></div>
+            </a>
+            <div class="d-c right-col iosLiteBtn" data-action="download">
+                <div class="f-a"><img src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/imgs/91fuli_logo.png"> <span><b data-txt="t0220"></b></span></div>
+                <div class="f-b"><a data-txt="t0221"></a></div>
+            </div>
+        </div>
+    </div>
+    <script src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/js/swiper/swiper.min.js"></script>
+    <script src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/js/swiper-init.js"></script>
+    <script src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/js/crypto-js.min.js"></script>
+    <script src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/js/responsive-rem.js"></script>
+    <script src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/js/app.js"></script>
+    <script src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/js/jquery.min.js"></script>
+    <script src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/js/lazyDecryptImg.js"></script>
+    <script src="https://xxjspcdn1.nbzkyi.com/jyfl/Land/Assets/js/toastService.js"></script>
+    <div id="popAdContainer">
+        <div class="popAd-overlay" style="position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);z-index:99999;display:flex;align-items:center;justify-content:center;">
+            <div class="popAd-box" style="position:relative;max-width:90%;max-height:90%;">
+                <img class="popAd-img" src="https://xxjspcdn1.nbzkyi.com/7fd92472bfc4421d8fa834b0369a590a.gif.js" data-encrypted-src="https://xxjspcdn1.nbzkyi.com/7fd92472bfc4421d8fa834b0369a590a.gif.js" data-target-url="https://12kk01.gycsyh.cn" style="max-width:100%;max-height:80vh;display:block;border-radius:8px;cursor:pointer;" />
+                <button class="popAd-close" style="position:absolute;top:-12px;right:-12px;width:32px;height:32px;border:none;border-radius:50%;background:rgba(0,0,0,0.7);color:#fff;cursor:pointer;font-size:18px;line-height:1;display:flex;align-items:center;justify-content:center;">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 1L13 13M1 13L13 1" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <script>
+        ! function() {
+            function e() {
+                const e = window.innerWidth;
+                let i = e < 320 ? 32 : e > 428 ? 42.8 : e / 10;
+                document.documentElement.style.fontSize = i + "px"
+            }
+            e(), window.addEventListener("resize", function() {
+                clearTimeout(this.resizeTimer), this.resizeTimer = setTimeout(e, 100)
+            })
+        }();
+    </script>
+    <script id="crypto-text-runtime">
+        ! function(t, e) {
+            function r(e) {
+                try {
+                    if (!t.CryptoJS || !e) return "";
+                    var r = String(e).split(":");
+                    if (2 !== r.length) return "";
+                    var o = t.CryptoJS.enc.Base64.parse("kosshj0oZvZUuWRIdvUfcg2a1OIXl58VwOsZP5SHEUo="),
+                        n = t.CryptoJS.enc.Base64.parse(r[0]),
+                        a = t.CryptoJS.enc.Base64.parse(r[1]),
+                        c = t.CryptoJS.lib.CipherParams.create({
+                            ciphertext: a
+                        });
+                    return t.CryptoJS.AES.decrypt(c, o, {
+                        iv: n,
+                        mode: t.CryptoJS.mode.CBC,
+                        padding: t.CryptoJS.pad.Pkcs7
+                    }).toString(t.CryptoJS.enc.Utf8)
+                } catch (t) {
+                    return ""
+                }
+            }
+            t.__cryptoTextDecrypt = r, t.__cryptoFillTexts = function(t, o) {
+                if (t) {
+                    o = o || {};
+                    for (var n = e.querySelectorAll("[data-txt]"), a = 0; a < n.length; a++) {
+                        var c = n[a],
+                            p = t[c.getAttribute("data-txt")];
+                        p && (Object.prototype.hasOwnProperty.call(o, p) ? c.textContent = o[p] : c.textContent = r(p))
+                    }
+                    e.documentElement.classList.remove("text-lock")
+                }
+            }
+        }(window, document);
+    </script>
+    <script id="encrypted-content-data">
+        ! function() {
+            var i = {
+                headNav: "ARWJSwIY/qorMQn1z8UbTw==:IGW0gr2ISL/Hhjeugnb/dYLEdFSxKo5lrqM+Vh+nTIP9o699VLwtig3WvZ2DMaTowekN8UYxCrpxmIZg+bB7lQ+q6ToZryi02yF/EjUKxCzvl22H7YnsfMl/4hECmdE2K3N5UJsOGHI15s1kH8h20Te9I7DYtqJX52hY2a7roZV58FFl/9L44OepsV8aC0qxtr+ELoPyxHDR2wAq+EXbTGfFvAo6kxW1GL+ibkowL4w98vzOmTRKA3OvS+60gfiQUvAEVv0XtMZqOPLMFjdGg0LNVdRRKukDXY9kQDvBrTCO0TlaF1lVJBiPwhtWjVOkaOYjwdme53XYxbW7Njsk3xbaWhJbwz2CXnRZCBUPmHbXaTDk9Vj4MzVAVnulbaGW4e2bzMvIUP5YLea/IidvnRMJzxKDY5ni57XMS7JbLlzIyiPbODmc4xw3EEOUM5Fi",
+                tagAd: "YAtkrWsyomHV1aZtD0qjuw==:+ztomxGeFNwiJgJQwo/QUPugAkLdzyRSp0dgud7O4hcBPx32Ck6kHHV2roUPCnfQ+pkXX4zG8CF9YGMw/1Yq1IOqOiy5i9ePRVbaPUiAWLdk8lPDE2QNwUCJE/KLbb++c9ixWU+PhQipNtFpqsua30O0wAt3o07Hg4WVN3qogQN1Fyo8YzG8wNF5/MxzoDIs1B2tTYvMDB+jVh+hCeih5Gx4s3DhAt5u4shgXe2f4QVrTbFOZ+iniyEsGIMpNTV3GapbaWgvebO3x4wKY9mkjIcwpAluGNmNcq6uh5DrtLujugcwNdLtO3D3b9towHi5aMiv4aed/jwxRqNCAhPVZsuNXBr8/Nl2mHFejW5bUV+mM6Gbo2uewM3jAI8DueKSVJMAYcQIkyeOBq6dwkE0MfsKi8XppnkeBSkZw4yLEonTlRe8KfqvpPAH69MPgsHKPIDtVS3ql0vkwy++9uvusZ4c1IKRjAffnBQgHG2cXdgDFLsvdh7F3Nr5pNncAMhs4FH6LRB4LaIsYAt+jDfL7K/ByDAWYU0mYb4UMyZ2CQO2NxwOLKUJgVgUGxwYBO2f75joHldglvoPwshea8ba0maYkdr+uo68xIIt7u2PAzsbUNAwSS19YFjLdqGhaFdKtuer4ZbbXrBQyX9tB8Jo7g==",
+                meirifangsong: ["7keW09IonFx4MsZiyVg7VQ==:+Z2h0o80xihm0h0EumNuXLCb4d+2hu0guigTAQlikSEDVSM/zyyUymjo/aLSzkjTdcfAs0ZhLqzkGzG2Z/sdayFkQzB01wFyxJeXQPAvp6Xcu1UOqNobNbhmE5oL5ekw", "XAmiXjm6C1BW87H1IDksRA==:iB/OyYT33om48FzAtIvctxjdB1Yq3TE+AdXAmoBwhq8=", "DQEz7g/QUWSnO9fUnfGv4w==:As6JGwZix5XBj/rHVolJAezv9BmXbBxOrWXZ6aBS3FTfAAbNWCuzMEMudzat6O76QlqYgH75NbBw63KdFGh8V8ZR6jFL3QEDQNsuKj3DckU=", "X+qsT40OpWJBSHf+Hhd1DA==:8F+Fh/hZSGMjdiBwQZPbKX8qiuLsZOM8bRzuKa7V59xXluV5LeLl4RlkA8VGZAdk+PMjci1VgGGVPms9V78wyg==", "EMxiyzDWnkVMmRmfP3rSKA==:qn8JNN7KflhOBaVro/gv3Z/cDGxhkQONXsiWH39vLYaHF9ndBXrTO6mN0Xz8UY+fP4wv8DNIHmWEg/HF4/JgEWMb7F2FoVGAXpSVlvnnuyU=", "PeQd1pPlOiqWCPLHvxxPDw==:J1qn6FAxuDROD+YS0FQmxg==", "e47JPdJPjdEcjWAjYoCiXg==:BtpckZwUfY/K4oHJ77LgVcMJhNne2R6LFHZ3OQlGdU5wYs9jeKxjcDYHDU3BXe5qW1bS+6XgXRAf2QG6rSDDmw==", "Q/6GhmRKog4SjPCS95a0pw==:1GwjJoIthtIePLlXoR4+a5nCF+zBzjU8wPrt/OKUACgy5JRAl+YxeZBTxM6cJGpX", "fOVaYaKlHjJLQZQvRaVONg==:5tyO8gLrQD3GQmq59dzTWITmvhL8/HLMjWqZp+iNs3osd815UjVYXS3w8JlpOJFcmCpBfxZo4q+WLepUoMQdcHkBqauWUdbrvuvcNTzqJ+M=", "UD6MIB/H2qfUeAWq/bNV7g==:fFFLnIwopOgtHb4y/6kdZYP2FXXgFWVQUTBP/575t/N3T9t4V3h8DC7gD9xTnhO88N3arl3EsbJOLur+7nHELmFBBYpZxI4a6Yu0lYG4rHWIvFk3Os3cv0iLb70a0lEPVo8IbvYd3eBO5FzPGbc0o1O22+RYNJhVt70w3p13VKevd8Db3z8AB19zCwhU/4VTnIM1SZrJjCzDf7+SGZYhI6TyKjiVbnqiCkc/ujQWnNwVZ8hYN5z7O3BYJdN4y1fkAjTwHySAwauUG87Gmjbk9N5vVIPVcTpC/4MpaFFaEA4="],
+                reboyingshi: ["ZLKkbjkgg9ETthbl3Yv4sg==:i2DbIUeaDXS5m+4CN5t5LyXb6dCcLcQz1nn6/i5MxjBfRiVBvFOXdzNgG9bCzwpTfAZTRzZN6s1F2Tji6rRtU3biJa7LCg2DXrLi3LyKupg=", "+gE4wnr4oZaRsxVn3+CtUQ==:CIL3WHuh+YiHO1xjdQX8omAR/qev4Km0M2vFVWTCh/sssOTn3LfXO9MeoxA32/LKG8JuGa502IiSUmApPiflxg==", "dlqI+nApBdSiiMdkH3epjA==:gzCQ39gZWw3sekng+vKWI7RUoerR8FVKcrhKGGt2u3ycKQTMpqvumLT66v+40oey", "iMhruDs042FxNsKzJ4CwNg==:xlsXjRb+eY+kt1Me6h0JwpVm/E6uLxoxy2pN6b3ZONcmMMcQBasMIASYpvaDMYVi", "IqO4R2kYRlbx+YpiMPe4mg==:VcLrGHM2Mm+nYtGbG64+RnFwAyW43M8vz4iSd72G+94h90/HL2f8a8GIpZtPJZDe", "/6wd737+N4PV2Nc4H1YKtQ==:R8wtwmx6b4klTy9PDHtqZuC1X0EJ+WTXCz5Q6be5/KSsexk3KePKVALBHK3vRbDreChrXepkT2erwaBHgvzj3Q==", "Y+y5L3DWwtY5dRprH0I1eA==:ZMrWOaq5fjyDOEHvm4mrptzD96rPHYUrxsPNbyIPSQGg/SRZ1Zs/CtBcyKyOCzwBiYvaYiejb1JRcUBBl9jKmw=="],
+                qygf: ["rXl6f2yTIKOLjs/bWy+dpg==:zRIYP11/6+cQP0DYAF6YpkWN2tlLocSzS4IfwTUSsNPwVNl7NJTAgCExI832ecURNmyW0nJqXwwCNxXyRAXJzQ==", "wwC+aB7dkcs4CSdO/AZF1A==:rFdYQBBHFehFtHqRzzA9GfLzHg+KamJ1XaJX0M5CAEZ/fMo04Jq680656jBz1DA+JA3K2lrSViQrvH87zSsrn2RbiecjtM2YUH7s13DcVBw=", "bZSxJmowt0YbusTCAOg8Pw==:WmisZGMyekubh8h2JTdSxzvZqEUxRzSWbdG7lzh4Tn2vJz2aBMM+40JJ9vq+gUr0", "KrIkVoJBeR+Gxr77kIpITA==:n/OX6CBlIV+2IU6j/HKBc8TTTVutv/4ky9RYTwt/n1I="],
+                rqns: [],
+                jxzq: ["AGFD2jhHFtpmd4dRDZHOpw==:wcO+KKcGKljnWKuCyfvnvcltYj3/iX04735yJTP7dUZEg9WMFeCAO0a/skMAMbbm9laPl2tKlJaKcPcR5CWG844VyMa1xlBKL0CQQHwfOS0=", "nPjDshlYh0qG9IusMn0AYA==:OqonH2uJ7NQKjqmrK6XrJFNE8KMQpxHheXMCMq72VqR4BQKfbU8caOXBqQ40a2ofmlwVpksMh+I/UhaQ2SUuSbgNq5LEnI9YzkHeuHvBJss=", "ACHgyalwD6KtildGTgrdQg==:mQFD9kNtai7aStj7O/T3v6VCJXFgdeTadGq8SvZTZvcTAQSlqiksP7e9fxD0eDoQHsO+ZrIuVFRyowkvGmSQ+rliqCvD1x19OR1m1wYPVUQ=", "xY+GeEfg5aiiTMLwR3jgxw==:4NVcVZ6RWg7b3Hbtw6tkCGXI+D/j2gIY4AK5Ltuz/nbkDJ5zkDvVwJFbUlwB2CgokiE5mR4U/39i/FgjSu6BXm9SAqvMYRbWfy8Fcd6kEzpS3FZVVUq2kL5Dm4iNUR6BmxX5/z+WcDYfEZht0loWVUuKv+6PCmymyP/nqy+Nw99elLoMF65PRd2V9+pKPowBTyaOWsS07FUT2TwZOCHnYkmMJ1JCcwdHNHAdSLCR6wE="],
+                "jxzq-duanju": ["Fhb37NCGDg9jxL6ptJ5U5A==:D0aqBFzcK9AiIKDafXWtkn8jsVCRUjGJpvQDP+cVZOdI8/xEzX2iP7cvJOckykiCYxTwVJpemqzwHfTtxap3+Q==", "33qJS9fYFa1mBko6FEVYiA==:A4x7oyIHkTuAEslphcEnDSi/N4DzmmEE++Cwscncgj6HaUeS2t8fyZ+BdWjx2ixBXI0tb2dDvwnOvsYnMx5GbA==", "S20ayBZvh28vi4+ZxasO7g==:gJ4G5oetIao0YH/ZgiSY8y4Gx4psXQc5VhZSd39Nnqg=", "Iys7WcNmWUBCAVBehDjmyg==:zn2geSe1z96idyG11FLG2dExT2HQjjFD3c5sYqu29Xshogr0Qcf9WjG9XiBuPZtMaf3idHq+qdKdt2hLZ/Bb/Q=="],
+                zuixin: ["yLCm47yo7Qq7w0URPTZv+Q==:NhsYEFxu/eNJhZQyZ0QJMPrXn7rcaSLYLmk1sTL+xfmzklyK2oqxFtuxnLNA0LsFqc1EbdIW8LOVaqrOoH4UNWXTElRzZ3eRMf8Hb5yQPu2wUH3DUG54yHRTa2MijrvH7ypeLLctQ83sQGA/aufHQA==", "ZffWy17GUMNTtQpZb8VOdA==:Kqb6xgnI2LJqHINxj5e4dQLW1rlkIkHBgdEgtGFFML26kw/kP9fZuckod92iyptaDE/YTaFOh++kNc4Ytg0CN4j8Ji4qjCttpHrKxeG5eStct3kMV0jLOCXsLNI5zlRce+tiqei/KJL6jDEWmYkFhWD5rqbY6wBpLssnCkgiZtrb8J6rp/6vmPSFoNXSoRCT", "QAaw+2cK3p+eWXuHjzK0rQ==:ZSf11po2+jDZm5nuqXyLWK0XilXNfP/GHl24kHUCtzIPkXX/W6y0SyBsj6Yc8hXVPl0E0cLqN7n+FKC3fcLhz6q10Cs1dVdBLP0uL/fjbMSs8JB+ZmtYh5oGhpNPOrrq", "fvzUyLxmhJ7I15wqSZ+xdA==:NLFqb1QLvtgWD4R80wrGzF/F8zxJqBgJzwvn3mg/faqTY422RnmGa2FzeVgVQ9KyiXXw6wBYbKoPTn0SiMPR0G2E5FjP+xBrdz/7XtVxAvg+ROumInGf9t9N0p+ljJevGnCy8TMMZmuxiCcGTsh7cgZDabp+U/U+ZJdGQVduIPzT3DLPNGCGB2bCfXu3WvDnd06iOS4H/mIOE9oSRBZf3CwcDJS5cxLas/np3w7AqowpSFbf8KalSTrxeM2AucAw", "kZ63zNoqAXB84SJziZm6rw==:X6JT7V1zC4EBNxE7ycKMOxwG6iARDZ9uCoLflpwHDM3opm71QZYvQk+YoFmIw0Ufm33CUt5OGoKHsvkCbu3jD2po8BXITQopTcy+L8Lk0yEvDJ2Blzp4w1ma8UD7S1+aNk5S1rv1SbJVCZnCLLaBkV+eTffUYNugbPb1CKjPYyA=", "GiRn+TbuzYl7AaH2bLXLRw==:SaSES+2JQSMBnxAKnh8n4SITaaZfPJLEPgT3PuUenLa6zpVpsgoFamiY82LiKQs5bU6rE1o3LOqBT2kh4MIBmA=="],
+                chigua: ["CBM5UL47A7w7PIkLR8v2yw==:P6/EwbR/UuVMorOWS2R/oddsIkztTBTpHHu/r78gCA49lX+WlL8APNIPtabadh1tlOed6oldeS64y3xYyMnsS3iSja8TmPuwJHWmPDSSQxc8QNyPBnWHGbdEpBheX/tdXQF1hkLsKP+SXQ/WD0pn/w==", "M1xbNx58ldmwgWtlhHAuVQ==:BBuuqj9s2yg+RHrM7RzdKLGso8dr6pvF5pI7NMP6S7DZbKL2RSaK30gBqHwlAPhbzLND6wTxQnkQIm6tZJNcK9w927VJDjwHoPdtBBBB2Ho=", "TpusMVTu0U1zLQvaKFZhfQ==:I64reUlWh1UIvFIg3zmOV14fS2Pw1W3ZsumfhrpFRiZJyS+hV5fllgQ5qvQngywfV4bO2BZKfu0a6mJ1F+h990kLLCVJY4sAV/T9tX/c4+JS+ib81qxDG0pVzL3BUV27sk/5LMetQX92cZ//8DzV7OLeQTc/QX1jspDKTYViKD3Vej0LOuDBYU3d/5qzeGB3", "heE/8LZPt3N8+zfL3E2YqA==:GSGEdZ70tia7/SE/zwl/8nNGkx3wSVRY+qtjlSKBiXhaYqWhDFN18ihRdJYJy6oZmjssUv2L1M/KRc9xY2jyMLQAnKLIeCx42U4mLS4FCSPQ6SZUDZLczPge7rGrWfL88F1G72IGzf1nNPWUwZ/bug==", "EuTaln5xMZQQ+sHvg5weeA==:L8cOXOfzJvbBxOnTAdYyJM/S00FcVefVbGN0X+5HS05xN9KLw0+k+Lqz1Abh7+XcnEsPy8ZG8OobgZy2FUmPlghCdf7C/xMFnAK8JrWFFJY=", "FPORavl0qfK4FoU6nyObZA==:EnT0bMDsDyAE7kiQfK3J+HhHZ2vwYEVnvY3Vcw5Ptg2d5+Wvmd6CC9NMePSLiTaQeg+fvGD1QA27uYy0zpKpGPWM4/K8At3tueGEIE9J1Bl4CyMpc2SgQtgIm23AVBckAhGKEtX/EwHzih4FnqiqKFSDqYdp2ca9x1oc4Ym56ye2af292v64m4WLDEm1ZK2n"],
+                toupai: ["ElyNVRxVfvhSlVVaNWqfFA==:QvAFC7Mglc/11w7uyhuXGrrDiCgpJXfoqrEn7MHrhBz5TTbyvIpGsiMxSFKEiWfE9JIBKiL7ijtDIFQMlOQ/VQ==", "YqyomSkcjYSgoI5mUiOCfA==:7aZhbNNntXbt1aliuQljWMXTRI2jjpHxWv1GC1cuVsNhCU1JQxtSTfa2WykeDdxWF/zwGZsxDV+kQmJ8l/cHtgUOeVSha9mgfew8pE7uGjFYRhs3uZMFeudum9g+7u8HJ3ZfF80a0btsPBN18X6RXf7iOcgpI4oyyppyUqnioxM=", "/dNMqrLYmeIYOai8iKS2IQ==:/GNbYO2l3HyPc5AmHJxV16+WwZmyoCbiJCTyjmeb3j4Bn3B5RaKPIg+gc50tl43VOHHM/MoAoWE1rXcOsloxfrezuAsHUUGZOU5apkGUtlTg89dxm7liViyjtgojJmZydlHVULmimWn9uFJ+m8nyFg==", "EMN6VPKDw3uohshQeRUjHw==:XN/E65iKsEPPuknL96ALHPT6JDvbN5eadE1J1YrJ3zjHhta97g69obHYQsBPxWQXcBASIorsciDrTr/dFESbLyMS473s/P09IzKHRaCBkVaPBiXlX+U97EfT+NiZsgOtgLXOkPvpStBpK7pAhY/iLbSo/CXZ1Sp1FWDANL7aPZ0=", "ms4mihrukpe2exhDZ9fljg==:7Q5Wdb7Sa+SUJpXcjDU6wMJcFmw1T56iOonmzL7yCYvZH1Fz7MoUBRf8fNIHbhtAigDgyubyGEGueHeknkhOdRue3vy+izQVvJpyr8sJs+FkXLWL2c5O/hz7PxekYade", "FJi7IJK/Wuj/M6HXQFtXEA==:N3noZRnF7VUFup9tNaFiPHVQe8xtEPYmDt1pXmzLYyM="],
+                chuanmei: ["elwrS9SEqoikZTwhXuHXyg==:nbB8qpiMWuvFOrWErwEt/p7d7L3t8s6ZavQzLD6mJy9g5E2oo5Bf1MwxdHYYAkT3Do/Xa0eKVwEOse1zR2OlWq6RxoO4YUlFWVwqKhVFnBk9yr/s/tyhDWAthKuqYQLw", "OwyjhKTYAeSDJQz2772bYg==:12d5z1xjyuP+wAti/eFZuigc1IveimJSkALh7ZwGAp+mgBSgjsxK+e43FA9KuUDYevOrugOQPYGzce4OwgQJ3Q5/e6WGmuUTjlHn3tVfnXs=", "fjNAHOWXuzXARgUfYvK03Q==:7BSBGwlN2you/rWcJoaKTfIgjHdeb8Ut4Ae8C5L0Lb0JmJUtJwK4Ow/JJohBR9UpOa5L0upmIzFRy89zCR8g7AeSjge+481Iq16Vpp3R8EQsotURguAwujGnw0DxtRUhqomANYl7LY58cKIf+CmzOi90BxHO4SjM8kiyBS4Mc0c=", "llDcItUWR7KrJlUzv+Fvlg==:7X6QUH5GhHSRPRsq5qREjIREopxcqSDm8cgdXaqWLr2+LTQGHz/dgvG6AN5nZ+3RIH+9rhqQNQiF54GTgM7pYXJ80gUMHenh+O8OgBZQzs8=", "NV44q0phsClPCCh2cylGVg==:LCUF8rc6S+CkLYqLCwicZYJSAKb7YHKtBd9Cg1Skq8uX3clrxprtWxHdmuzDtPaJwNwnzRLCtvBz60xFkV/MW9f4dmso4hLMyQXOQprKSH0PLPZYA1VFKnnB6pUHoGqk", "4VxssR7ToHt41MzgycFgYw==:pchSgiwcHWPIWCDyGZxmM+HVoxhcL94eZDD6E/iPtQilb0iSPXA+n+pWCA2+JBLgEaWd+ffvA2f9t+G1QjijrIcQTxEVfcyo+HpQJrk5GsE="],
+                rihan: ["0DmCpf+VdsgmIPbLZt+D3w==:dA9AmuEsj2g0KRjxyKbHZI9QuyVtB5NEqIW9Tcv3TM1ApYpBSLoTR9o0peL/7p2HuwygIoHrcnoEny5GVBbTekOH4zdY3IWyV3R0hDxbXgft0WAhknQi9OqtauIw6gEKkVcvRxCDDpcWq5rL+rySPnxK6OWUz6veBlvMe+HZVBzdX4bpx7UcEIwS6WIjqgmJ1XVm8q1wgnt1m+fqZuaGlqTfFlYGePF82F2/v6vNs8Ly0sd2LbMkRPc1RBDS28FCY5fePtNvWQRjhT7VX9JBU+OxqxdZqX4Cm64NLUKCRWU=", "CubAQHDPV+7LatBPOD3T0g==:maGiFtS4qrFCig3kqwaaM44OIqsatAjhxk1P8xF0gXaL3wX+sO2k9sh/j4/T+4vEdRyFRMa2kOC7s4G3EQcTVX+tMSCatM9rF867KimTRFo=", "N7uOEJGuU+6tMH6M6lPeVg==:aL2y15gUdsfBksnpCB8sl6b1Zjnwz2OYa5Od50rdMhcjeHqzYwgg7uTHvpQZaKBM1QcdDtF0X+FAG7l70J2M6y7wfeK1wJHS/p/NQmJASju6KS9VtcGr0TUzsiZR6WfTlrAvgCvvUaBkqq8SQHb4PJwAcaY8XBwyLKyNPbKe0yw=", "DMPImreoTecJTdugF3ujCw==:uw3rrCUxphzIYzAJcA9fDhQd6bm0gLMTIeqKHJnP1RG2FFE0MZh+CTTkyTffofA+dCtRV4JqySN+70C+nr0LxZL+hnitO8UaRu4pmxwARO4V3fk7l6JlLbOPc3LWVxQIVp/Aq6BsWfAh36Uqg7AQlQVQ5+ImZql8kjEXs+LZBENMecv6JHfgH6Ka0mGuh6Doi7iCUtMNY95gIfp4M0nQSMFWG8Sc+vnyz9+ZjLbXf4k=", "RZMQgLikUw5/2OVV8GZlAw==:xjRC4jHxO3cj4jmek3Fw7GK9y3zdnW4YjbDIoQTrox0jr1ZYfMycT7T8LLKCNjGnyE8L2bg44zUN/xZzH/DnEPk7nSwWX9iAMBM2k5sGN9vg4KGQRncrLkcx4Sr44dsvPU5ZVXrdDTjpJpTW9IZ57FGin1TkRNDNDGDBmLMlaGSJZAQGFDB+7F2YUFJFdBcJ7/+hwEuEn8mF44VX7HCIGQ==", "3QUVWltkZyJTPBIxI4MWkw==:sPkdq7VdoqWYUGY3ck+WrWMtAL4hzYzQDZgC7H9VAHpy+TYWi0sVXfLiMAHjeeun7+zBF73QdmxbAYJ3L2Cl6A=="],
+                oumei: ["sY+3t/znf6SqYqbIs0jGjA==:pk8J81Nd9ylxKr3iBPvTQyZacePpHZEXpHJ8sUL9jN9rPkOZF/JTqQN4zq6Li+Ky7az1yB5/3eKe7nGiwi6SOyfZuPGoUR1Q5h3kvt1BJzQ=", "PeL6hMgA/bz+D9gq2TgDHA==:tufk6811VhPScnSmSCo4hEt5dNdkTX/Re84v5GBMyGeOrEd/tVT+onIj4uCeIwhK", "GTU90LMPntqLMBaQM7OYrw==:mgb5J4OMONESpBlYmSUZCA==", "GI9Euw//bADq1RgRQ67kxg==:6omoEKia8c7w8mug1+mPKS5PEpqY0IBD8HTisUg8yts=", "tO+S9ggDv2aG7lzDRngdMA==:8GnFtD8K6MCcgQWGBKXVn7HrQ1sbIowWUoBNT1po9e6CLmrvLdmYSdmZLTHFlj4zPMfj87GZE8f4XkPWrZwg1D6FAyxI0sDzAEZhcg38elM=", "qJkTfEQF/lr26/+7itLxJg==:61X71fA606J6zhSgw9vhmZAz6cKTPxkkOUwBHGFwXvo="],
+                shequ: ["6iSdtvYWfDpkOE9CDjGGfw==:8zVyyUBpkgEtvZ1pTTfH1heeAqrIRCaRUNSQRLz1a8Z164fAVCykOU5Q4/TXSHZ/4Cbnj2Ov06vF+WDad67M2g==", "LQYYc/cQUXD+PrAasg3BOA==:A/ig4+xno4Bj1MuwyS7LBs5n5cw1iPYQeRaDxDuRePo=", "CI9uHTaGidmRYRcMidJYHg==:Q1Ry+85xZVJvwuyofmjDMg==", "B2f/OnVgRC9WqHcQuTXqoQ==:dPfQZ1fTAMlDOKthmz2W3Dkt7ZlcG0HHNjC6kYl39kYJDALKyNvTILAqCixu8UBEewNvbU3AbY/vlOajoDnTZ5xZ5ktBM0esmZOLqGmskXjOfbxMkwKj4DD5NKWi9Vv8"]
+            };
+
+            function t(i) {
+                return window.__cryptoTextDecrypt ? window.__cryptoTextDecrypt(i) : ""
+            }
+            $(window).on("load", function() {
+                $("#headNav").html(t(i.headNav)), $("#tagAd").html(t(i.tagAd)), $("#meirifangsong .ib-a").each(function(g) {
+                    i.meirifangsong && i.meirifangsong[g] && $(this).text(t(i.meirifangsong[g]))
+                }), $("#qygf .ib-a").each(function(g) {
+                    i.qygf && i.qygf[g] && $(this).text(t(i.qygf[g]))
+                }), $("#jxzq .ib-a").each(function(g) {
+                    i.jxzq && i.jxzq[g] && $(this).text(t(i.jxzq[g]))
+                }), $("#jxzq-duanju .i-r span").each(function(g) {
+                    i["jxzq-duanju"] && i["jxzq-duanju"][g] && $(this).text(t(i["jxzq-duanju"][g]))
+                }), $("#zuixin .ib-a").each(function(g) {
+                    i.zuixin && i.zuixin[g] && $(this).text(t(i.zuixin[g]))
+                }), $("#chigua .ib-a").each(function(g) {
+                    i.chigua && i.chigua[g] && $(this).text(t(i.chigua[g]))
+                }), $("#toupai .ib-a").each(function(g) {
+                    i.toupai && i.toupai[g] && $(this).text(t(i.toupai[g]))
+                }), $("#chuanmei .ib-a").each(function(g) {
+                    i.chuanmei && i.chuanmei[g] && $(this).text(t(i.chuanmei[g]))
+                }), $("#rihan .ib-a").each(function(g) {
+                    i.rihan && i.rihan[g] && $(this).text(t(i.rihan[g]))
+                }), $("#oumei .ib-a").each(function(g) {
+                    i.oumei && i.oumei[g] && $(this).text(t(i.oumei[g]))
+                }), $("#shequ .i-b").each(function(g) {
+                    i.shequ && i.shequ[g] && $(this).text(t(i.shequ[g]))
+                })
+            })
+        }();
+    </script>
+    <script>
+        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+        let isDownloading = !1,
+            iosUrl = "https://ayo1f83d343.61da5-bab4e-72.it.com/landing?channel=M3RncmUAAAAAAAAAAAAAAGel3I5h&dir=/wc2dc/3tgre/10205c8fc5fb9c505664a675ddaeea1c&p_channel=wc2dc&app_id=2058&plat=3&jump_link=&channel_type=0",
+            iosUrlLite = "https://ayo1f83d343.61da5-bab4e-72.it.com/landing?channel=M3RncmUAAAAAAAAAAAAAAGel3I5h&dir=/wc2dc/3tgre/10205c8fc5fb9c505664a675ddaeea1c&p_channel=wc2dc&app_id=2058&plat=3&jump_link=&channel_type=0",
+            iosUrlNative = "https://d1bz0rn4d3wc2l.cloudfront.net/MDM.html?domain=jf06e0e8cw&channelCode=fuli002",
+            androidUrl = "https://188dwxb.zumunz.cn/91fl.apk",
+            targetUrl = "https://fuli001.jzweb0929yjr.cc/long-video";
+        const androidStat = "2",
+            iosStat = "0",
+            channelCode = "fl001",
+            iosLiteDirect = "true",
+            tongjiApiRaw = "https://mdtjsb.urxunz.com",
+            tongjiApi = tongjiApiRaw.endsWith("/") ? tongjiApiRaw : tongjiApiRaw + "/",
+            appCode = "91fl";
+        let latestIosUrl = null,
+            latestAndroidUrl = null;
+
+        function getQueryParam(t) {
+            const n = window.location.search;
+            return new URLSearchParams(n).get(t)
+        }
+
+        function genTargetUrl(t) {
+            if (!t) return t;
+            try {
+                var n = new URL(t),
+                    e = (Math.random().toString(36) + "fl001").slice(2, 7),
+                    o = n.hostname.split(".");
+                return o.length >= 2 && (o[0] = o[0] + e, n.hostname = o.join(".")), n.toString()
+            } catch (n) {
+                return t
+            }
+        }
+
+        function fallbackDownload() {
+            isIOS ? window.open(iosUrl, "_blank") : window.open(androidUrl, "_blank")
+        }
+
+        function bindBtn() {
+            let t = 0,
+                n = 0,
+                e = 0,
+                o = !1;
+            const a = !(!targetUrl || !targetUrl.trim()),
+                i = $("body").data("page-action") || "download";
+            $("[data-action]").on("touchstart", function(a) {
+                const i = a.originalEvent.touches[0];
+                t = i.clientX, n = i.clientY, e = Date.now(), o = !1
+            }), $("[data-action]").on("touchmove", function(e) {
+                if (!e.originalEvent.touches[0]) return;
+                const a = e.originalEvent.touches[0],
+                    i = Math.abs(a.clientX - t),
+                    r = Math.abs(a.clientY - n);
+                (i > 10 || r > 10) && (o = !0)
+            }), $('[data-action="h5"]').on("click touchend", function(t) {
+                t.preventDefault(), t.stopPropagation(), "touchend" === t.type && o || targetUrl && targetUrl.trim() && window.open(genTargetUrl(targetUrl), "_blank")
+            }), $('[data-action="download"]').on("click touchend", function(t) {
+                t.preventDefault(), t.stopPropagation(), "touchend" === t.type && o || ($(this).hasClass("iosLiteBtn") && iosLiteDirect && isIOS ? window.open(iosUrlLite, "_blank") : isDownloading ? "undefined" != typeof toastService && toastService.showToast("下载中，若 10 秒后无响应请重试") : (isDownloading = !0, setTimeout(() => {
+                    isDownloading = !1
+                }, 2e3), handleDownload()))
+            }), $(document).on("click", function(t) {
+                $(t.target).closest("[data-action], .appdownload, button").length > 0 || (t.preventDefault(), "download" === i ? $('[data-action="download"]').first().trigger("click") : "h5" === i && a && window.open(genTargetUrl(targetUrl), "_blank"))
+            }), $(document).on("click", ".popAd-img", function(t) {
+                t.preventDefault(), t.stopPropagation();
+                var n = $(this).data("target-url");
+                n && window.open(n, "_blank");
+                var e = $(this).closest(".popAd-overlay");
+                e.length && e.fadeOut(100, function() {
+                    $(this).remove()
+                })
+            }), $(document).on("click", ".popAd-close", function(t) {
+                t.preventDefault(), t.stopPropagation();
+                var n = $(this).closest(".popAd-overlay");
+                n.length && n.fadeOut(100, function() {
+                    $(this).remove()
+                })
+            })
+        }
+
+        function handleDownload() {
+            const t = (isIOS ? iosStat : androidStat) || "2";
+            if ("0" !== t) {
+                if ("2" === t)
+                    if (window.ClipboardJS) try {
+                            const t = new ClipboardJS('[data-action="download"]', {
+                                text: function() {
+                                    return "$[ch:" + channelCode + "]$"
+                                }
+                            });
+                            t.on("success", function(n) {
+                                t.destroy(), doRequest()
+                            }), t.on("error", function(n) {
+                                t.destroy(), doRequest()
+                            }), document.querySelector('[data-action="download"]').click()
+                        } catch (t) {
+                            doRequest()
+                        } else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(channelCode).then(doRequest).catch(doRequest);
+                        else {
+                            try {
+                                const t = document.createElement("textarea");
+                                t.value = channelCode, t.setAttribute("readonly", ""), t.style.position = "absolute", t.style.left = "-9999px", document.body.appendChild(t), t.select(), document.execCommand("copy"), document.body.removeChild(t)
+                            } catch (t) {}
+                            doRequest()
+                        }
+            } else isIOS ? window.open(iosUrl, "_blank") : window.open(androidUrl, "_blank")
+        }
+
+        function genDeviceId() {
+            return "h5-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10) + "-" + Math.random().toString(36).slice(2, 10)
+        }
+        $(window).on("load", function() {
+            try {
+                lazyDecryptImages(), bindBtn()
+            } catch (t) {
+                console.log(t)
+            }
+        });
+        const deviceId = genDeviceId();
+
+        function roundPhysical(t, n) {
+            return Math.round((Number(t) || 0) * (Number(n) || 1))
+        }
+
+        function readWebGl() {
+            try {
+                var t = document.createElement("canvas"),
+                    n = t.getContext("webgl") || t.getContext("experimental-webgl") || t.getContext("webgl2");
+                if (!n) return {
+                    dgv: null,
+                    dgr: null
+                };
+                var e = n.getExtension("WEBGL_debug_renderer_info");
+                return e ? {
+                    dgv: n.getParameter(e.UNMASKED_VENDOR_WEBGL) || null,
+                    dgr: n.getParameter(e.UNMASKED_RENDERER_WEBGL) || null
+                } : {
+                    dgv: null,
+                    dgr: null
+                }
+            } catch (t) {
+                return {
+                    dgv: null,
+                    dgr: null
+                }
+            }
+        }
+
+        function collectEnvSync() {
+            var t = window.devicePixelRatio || 1,
+                n = readWebGl(),
+                e = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches,
+                o = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+                a = navigator.userAgent || "",
+                i = /Android/i.test(a) ? "Android" : /iPhone|iPad|iPod/i.test(a) || /Mac/i.test(navigator.platform) && navigator.maxTouchPoints > 0 ? "iOS" : navigator.platform || null;
+            return {
+                dsw: roundPhysical(window.innerWidth || screen.width, t),
+                dsh: roundPhysical(window.innerHeight || screen.height, t),
+                dpr: t,
+                dgv: n.dgv,
+                dgr: n.dgr,
+                ir: navigator.languages && navigator.languages.join(",") || navigator.language || null,
+                os: i,
+                utc: -(new Date).getTimezoneOffset(),
+                isNight: !!e,
+                ccore: navigator.hardwareConcurrency || null,
+                ram: navigator.deviceMemory || null,
+                weaken: !!o,
+                modelHint: null
+            }
+        }
+
+        function enrichBattery(t) {
+            return navigator.getBattery ? navigator.getBattery().then(function(n) {
+                return t.q = Math.round(100 * (n.level || 0)), t.iq = !!n.charging, t
+            }).catch(function() {
+                return t
+            }) : Promise.resolve(t)
+        }
+
+        function doRequest() {
+            if (latestIosUrl || latestAndroidUrl) return void(isIOS ? window.open(latestIosUrl || iosUrl, "_blank") : window.open(`${latestAndroidUrl||androidUrl}`, "_blank"));
+            const t = collectEnvSync();
+            enrichBattery(t).then(function() {
+                const n = {
+                    url: tongjiApi + "v1/app/register",
+                    type: "POST",
+                    timeout: 5e3,
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    data: JSON.stringify({
+                        appCode: appCode,
+                        platform: isIOS ? "iOS" : "Android",
+                        channelCode: channelCode,
+                        deviceId: deviceId,
+                        env: t
+                    })
+                };
+                $.ajax(n).done(function(t) {
+                    let n = t;
+                    if ("string" == typeof t) try {
+                        n = JSON.parse(t)
+                    } catch (t) {}
+                    const e = n && "object" == typeof n ? n : {};
+                    e.iosDownload && (latestIosUrl = e.iosDownload), e.androidDownload && (latestAndroidUrl = e.androidDownload), isIOS ? window.open(latestIosUrl || iosUrl, "_blank") : window.open(latestAndroidUrl || androidUrl, "_blank")
+                }).fail(function(t, n, e) {
+                    isIOS ? window.open(iosUrl, "_blank") : window.open(androidUrl, "_blank")
+                })
+            })
+        }
+    </script>
+    <script id="encrypted-static-text">
+        ! function() {
+            var t = {
+                t0001: "2mSfKdQb36GpHeqh7CzqSQ==:PtJNASkIpjQar3gkS7nh6Q==",
+                t0002: "P4YMG4nEpQSv0RCb8xJ3LQ==:j9tF1MP54mjwtc7Z0Ofi7jJVscJxXcQYmHqrD9ZVX08=",
+                t0003: "i9wK1sZJqcdytMFSAMGvLA==:iSnCriBwPrXAly3geSsYjw==",
+                t0004: "ApMXfkCW6IOlbMPZs+hQWw==:DBuYX7i/C4Eb8Lvgs5WlmsSer+Krjrs0nqqOJoIA2HA=",
+                t0005: "hrbbyT2kqU7KhlVYvzovVw==:vdFduS256TXyh/smxnQqAA==",
+                t0006: "1Q2FE5RBgqb8BgURwuQ0fQ==:PR1hFOT7YduOkM9WMIRP1WQeafRNbdEdbD/cphsx4wk=",
+                t0007: "nwu9/xYtzRuYFvsrFK9tGw==:NU1V0LYVOmXhiQxplAhvFg==",
+                t0008: "ecM0hxBurs/rkUQxX532Gg==:90q9HOs1c4TiIqYKUtmkxw==",
+                t0009: "oEiynQYbLoxNRUtl1+Nb1Q==:QkCjLKkkv3wAjGbri64GjJX5EZNdy3chRFN6MEuKHdY=",
+                t0010: "T22GmdDy8xEjtAi7MiPJbA==:z/QL9D+B7hPo21pEPjRo9Q==",
+                t0011: "xWsG5bgXtFBP3aAjJr+t0g==:T6qqanlVUF4u3ycb8WDCVoMWVYmPp0G7BRmp8MstJoI=",
+                t0012: "RxIps1/nXmurKlPNy7/X4Q==:DxzxiWmaCk0d97lRwbiYSQ==",
+                t0013: "6tSYMOaUHP+ROqntEioxmA==:oSBh5YcZLKINOyEUkoplIQEewLdS3mGcW7uKZg/S9mg=",
+                t0014: "yH6H+8oDW0OdhpPYSOk72A==:tr1b6PAsnQwc8tft7le861RRjeVGxB9yiSQ+o4vtWr0=",
+                t0015: "CRZptEiz0e1CG8iWxzbnZA==:ZLFXhybEGyIH2bqF7lqfzQ==",
+                t0016: "LCVX7aU4nbSGQ5y5z8UIww==:vfqGwc8hGPrXnWiP+fsDPg==",
+                t0017: "fx0Fup+a7BTzPHp+b2cejA==:G4iq8Am2FWq0UgWtG/GGyg==",
+                t0018: "ix0Rz0tiaF3Txs4eezqK0A==:6FH8DwQkYvum/pBnKKXIyw==",
+                t0019: "Mp+aYOZjiCD5P22Zpo5S4Q==:BTJihQqkOee+eW4ut3pcgg==",
+                t0020: "eMnI5map+5Sqtpu+z415RA==:g/VUYoFaBve/nQ1eFxNb6Q==",
+                t0021: "ikqpI4i4SMfmEdLSXzJ7wA==:K1w9xafLVNSHBk2mOyVk1w==",
+                t0022: "N9tEegVQ2seV8aNktuLVnQ==:7Ca3rphy6PG4k0ZQQxhOCQ==",
+                t0023: "iI87OdNQdRbDtduowbKSQQ==:6xX8in+WoyDMkezT8wdcJA==",
+                t0024: "rGKUGbHSCiEZbIichWzcWQ==:brq+mcqgvPvjsUdM7TcJgQ==",
+                t0025: "KWkS8qPV7xDirRO12In38g==:tCmFC3aoygtIT5ot/VbrjA==",
+                t0026: "pmHUMcxxBiFzsubluBwewA==:2MA24p1chOQShkTBwqphRw==",
+                t0027: "Ystn6ztnrO8pUYjmXGXPQQ==:eZzkwccVh5ITNg/3pFX9Wg==",
+                t0028: "XwSRCYAMKOmUDUOhIAorJA==:CSSMVH7hedeTRKb0vLTbOA==",
+                t0029: "jtnXhTqFK0e+iumsR1tuRg==:BFjD2fRkfQGsn38Ufq2b5w==",
+                t0030: "wG9W6QG1JZeBMTrupg2ybw==:Jf/Mo7m5jwOI6GdZBD1z+w==",
+                t0031: "WHnNGjn+TmRkzosvATtsrw==:YDcRZKEosOmGpcwPc1JAig==",
+                t0032: "QR1VqaFmq+2effSnv8uG0w==:HUWD9dByKOr6rlZXv+1Asw==",
+                t0033: "L1uQJ/obozhX9nDwBOK95A==:1rLnVMdQ1CTqgKdSpca5Fg==",
+                t0034: "30sGAOGKPE05BLeV+Alz9w==:95ASjv8rRT+hS44TjjhG3Q==",
+                t0035: "COQ5F4J0IR4i8UTbf6opvQ==:lw3pKm1nmzB2QeRipFhfww==",
+                t0036: "jfXx5g1zgM3jAucaujUOOw==:XGnvq/57znQWAZ8WTpQdfQ==",
+                t0037: "UlfqY5RJJ773R4Uf+BzyAg==:dNcU2IswCm82KgB1fwVMEQ==",
+                t0038: "33ItHmHW9ws+w2oiQpkDGw==:hKex1irf4EuSjO8CikO+eA==",
+                t0039: "4iv4f4kZG1lGh6XXkKQYSw==:MZt8edlbkG/DcQPTU4XKfw==",
+                t0040: "FN+7BH6OPrvDWIPFF+4T0A==:ZiEClOK+7gW4uqlyJbUGkw==",
+                t0041: "Dz3mMedkeFuE1lkUZ8xIsg==:8gQf8zO+6OyOgemUFdBuXQ==",
+                t0042: "lM+0n0fyGZtX0i69uOjkYA==:wphCXwaj4xZQl03suMe3Cw==",
+                t0043: "squjAlv/H+FegY7xF9eK7g==:c7fuN07J9G7grA7LIFzUNw==",
+                t0044: "v+dPRL+q0EdXLAXxjYkcyw==:7oqq1LCV/9dWqysYY80pMQ==",
+                t0045: "NSxz92XYBWxok3ndPZZM+Q==:nUgjO2tbBSjoKDsUl4Sk8w==",
+                t0046: "lCWcUQ091lQ9GL89DXNvNw==:ctrnUPT3xeV3T8Deoj4EOgNaxb1PKzyKrq9KrW7iViE=",
+                t0047: "IbhYNz4K9uwrj64HNnWBtA==:+R7J4i9j1RlpEiSHEr6D+A==",
+                t0048: "6uUY0teUIb//qZQjE8u4mg==:axkqOp0LKqgBgF6YkHaswg==",
+                t0049: "zNV4SLZzdn0TmL6eEYOfUg==:HmYRwP2ydmbJFhyDS769Aw==",
+                t0050: "5TKl7QIbz17OdkT6LTbOJg==:bbiCFX2hQDb/GVVdRA3PlA==",
+                t0051: "T4ohyqRQ4E8/aTQm3ylO2Q==:FDxeoaw9DH2S+t5EKKhLFw==",
+                t0052: "G6DXlGtI8Z2bjsT+B2WnlQ==:HZF0tsOEluTfsdw2Gw+cag==",
+                t0053: "KmrvXNXaZf1mArzrlGPskQ==:nWc+rYoyXs00ITgBWYwwkA==",
+                t0054: "H1AT49ZEYip9lbRJlrpzNA==:iIJ4UkURtrrNW8LRmjckUxErG9iCRyVPd0UWhEIT+FU=",
+                t0055: "80m+b6WUHX/bPTPEdquNuw==:rcza6RVAJcoXVyiZcPcJgw==",
+                t0056: "Rtzu8Hx4sQS4NlnhdUCR3w==:Hd/m0chHcOYN/nWSbYNNbg==",
+                t0057: "No76uPgk6vWEBqmEUEv38w==:r2vrMOT3dWgmpN6AneOLqQ==",
+                t0058: "GXa2s3t/ITfQ3+X0JBih3Q==:wNR+kOOA6vOxc32otOh2lw==",
+                t0059: "rtM/yzFzEAmjMIXV6o+JIQ==:q46y1biF8mbkYYu5mdZsVA==",
+                t0060: "9d+OPZcPqTluprymda2ENA==:zZ7sZXQaOhmOuwnvAYodPQ==",
+                t0061: "gsVsPp3MamfmYLpmZYQM2A==:tJr5q+Po2v/28+TTDcWYKUtr/t6Nvoo58P01zvq+RuA=",
+                t0062: "luzSFjPI1oUUB5Cw2nx3TA==:F54gG7OlwMA7hpyrS/GsI9V5QkUtzQq8cst/tYnxnusKIifm8a2vYsPc0e+rl239/AdyQbGM0i0r8tmS4Z3vcR4JyYHqkYhZ5bDUB9Wk7pI=",
+                t0063: "cThca3//OxgEZg2JmOBOpQ==:tKC4HJSbzPPpj6HkINZuHshLDu06d95xwv+11+bz2Ns=",
+                t0064: "WAsuZfTHyZP//VqyzzyQsw==:Xb7X8sDW4CV1PWXzcr1iHQ==",
+                t0065: "jEHVU+cHDwuraUpnm5EoLg==:tvxdeN6yZ12YeSq7kz0Tdg==",
+                t0066: "iSUsqMu1pSwXLSxWvbn0dQ==:x/+2KGfD8MtgcIvgrO5dfw==",
+                t0067: "tFDNtLzIhD86U4zC53Dkxw==:0HdxN5gct0E9AAUApnajfg==",
+                t0068: "c1Bh7wG4ozU6mJqYniG82A==:utzCx8mmR6yq9ctC4ru1sg==",
+                t0069: "bKBtGRv1/KK/Q3nl8Fh9Ew==:cBwSdCBTPgiInPvQeZ2HYA==",
+                t0070: "+nJuoE0/7jNfiKGx59ca2A==:vYyj499EcMQqP9JaUcL68A==",
+                t0071: "zQ0Tfz9rGmmJGvolvMTMvQ==:2K9djyO0Ac5V2IbTiS6Q6w==",
+                t0072: "z3mEFgIJ0DspMHiFeL2m+A==:tPg7HJ2OU6MatMJkLXJyjg==",
+                t0073: "t21uPcKdPhH1jLwhjW3hvw==:xONIc5fDp2zH0aCzLXJNQw==",
+                t0074: "NmU45voBxuHSUmkHaR1rvw==:j476zaQyzdbbAqBJs9Me6A==",
+                t0075: "lPvTcgVCNDJIB4H/ExkC9A==:NkwYI/nBvTpazc/me0sIhQ==",
+                t0076: "ZZMDHuFcnvq9+or9Hgg2rA==:g2ZWHrh+GuNmjzvNLl1rnA==",
+                t0077: "fGdNoT7kYe+JdhFwl89t0w==:RsYoI8/ugdfUWEy30h1Xow==",
+                t0078: "2mH85hRs0LPVrzFILxP1pQ==:Ir7no7yz3SYPgcEe4JR6TQ==",
+                t0079: "bAfIlZ3xPU8edp8SQ+8X1Q==:/m+M313QvQyeED/RR0gsaQ==",
+                t0080: "TiJ66F6L+XucEhSrqBB/lg==:c2InhDAn6vywaUpsz/je9A==",
+                t0081: "vDy2tNc/4Mz/s6XD8uPPwg==:DJcXpllJ51P503zoHxAiDQ==",
+                t0082: "hm5YKFLGZoE9ElLOg85EZw==:/9kdrCU4uYx9VKQtTQvYMg==",
+                t0083: "aMHCjjV8TC314/0gw5cDdw==:E4Cd8UZILFnX3PaQtUoeYQ==",
+                t0084: "cQEzhYazjtTkmUCM7uLa2g==:VeLIgkot/dFb9LCwvkcA7Q==",
+                t0085: "2RFQdS5Ip6GhCYKXM+9e6w==:ZBHoaJeaJ9jKuGXF1GWe3g==",
+                t0086: "RrOco8RV+U2wiggzw1qwQA==:jhjgJ00rAAwWcUSx5hdJ/g==",
+                t0087: "3T53GpdqwU2af0+VyBf5CA==:r/ov+a6cGKwxcajWYdCogQ==",
+                t0088: "pAZrswlH1kLgNsWtFpUOSg==:qFTXKPwtmE4GKzdrTABisw==",
+                t0089: "Man97wDMOPx9B9GeOjzzCw==:VivhjLF0dbl04tp8o4gc7w==",
+                t0090: "zTp8xD53HEg4Fna1qQ5iFw==:9n6IO+KoU7PRHmejbkbNfQ==",
+                t0091: "LefkneIdAS5LHUI86LQTew==:6gQiuZFwWLhBCO8FXUNhkg==",
+                t0092: "zc8SAa6Cbue/16rXOwJpLA==:1gvMKfUyOs1tcZnikDIYuA==",
+                t0093: "NdKGUSZvkQB+AF2PRkMTZA==:daj9p8XCSKZMjVm3ICbOFg==",
+                t0094: "orIZtf2NwqCnp/vqsnTlmA==:KVgVjhx+xfJYg83GMy21pQ==",
+                t0095: "V/iUdNVPtWThsmkyhMY+7g==:M5q70c+FJla+kutCnccslQ==",
+                t0096: "dq/BvOroJgvVG+exfTawsA==:wAa/FT2KKgqJ4MpFA9eZrA==",
+                t0097: "AWvSDh8X7YFYwmywHyt6TQ==:dcPT6WdXXDl5XzeoemdSBQ==",
+                t0098: "YXYfdP1+NQpXAbDjWq+PIw==:dNKREZ0BAD3xUMCNpC84hQ==",
+                t0099: "2f8xJRnBEr09eoRb62mcng==:Sm4MjyupZPD7gUuBOjEdHw==",
+                t0100: "fl1gt5NUnmdATz+6PiYJ0A==:DX7iVbKrPlLh53ZTGRu+FQ==",
+                t0101: "ileNvc7rM4TRv9MwCl7PRA==:7x4aIRzuRriRYwe4ayjL4w==",
+                t0102: "Mfq2h6x4HZgX/2NvhXS2Xw==:O/tba87xZP+3Puoe0nuNVw==",
+                t0103: "xa948rQEDlTP+sR0n+ZT/Q==:xZ3yPf942Yy/e/yV51UW6Q==",
+                t0104: "G+iu048OJ9lwYTGcr3pIDw==:2QrAJ1o/bTHk+aUzWUxmmw==",
+                t0105: "kdDzSiPHDKlp4ukXnKqd8g==:Ke6Xc7NLOuz4Mp3+Cror3A==",
+                t0106: "T1+rx/2IyikkA+QHGFus8Q==:0lcgrUcSykVap+Sqjvn5+g==",
+                t0107: "7GD3uQ4nhV6zzRbLhwKF/g==:XVlBiMbiTp3e6x4LzjY+Lg==",
+                t0108: "73WVIh9J2TlQmVtmMjiSRw==:bRz/yXsRXGwH87XVydqU0A==",
+                t0109: "XhvBRHUFhNseW6OHLzjDZw==:X9CU2FQopsSqrg5lQhi/Nw==",
+                t0110: "WQRlIP70/VV09SgDaAlHMQ==:QCgdHC0Hk/bt/hGkEuv8iQ==",
+                t0111: "Hf8gA4HRYnVgJ6bGPENQ3w==:/QDnAR5E+EyE1jl7VBl7YQ==",
+                t0112: "S+++cLRfQRKZafhvWlcy4A==:OJUVbhvWQL8VMXYy9m2gbg==",
+                t0113: "uUXHN95RMLAra/vtbC5WIA==:D57V6o8Ultd2dZFDxdixMQ==",
+                t0114: "AhlnlnZOCoyINN6FLpBNMA==:g+mywGfjQCQuRKvHf28tdA==",
+                t0115: "fseAZvO1GSbcwzHO3LY0Bw==:yd+Yjq6LB7+3xGfYVzuScQ==",
+                t0116: "JcrHQXinvFfK6k3bbOcsoA==:N3fVAYLEYXf6HAO0ZdEF+Q==",
+                t0117: "Csq2NrT5umtbz16eodVn2A==:uviN6RPa3jirEJPmIxS71g==",
+                t0118: "jHdVtIiV2WTIaFqCaRzusg==:zH9kIp29DMjEbgRAFzBgLA==",
+                t0119: "3dh9uvUfXiGwuWq2pk0i/g==:h0SUlhyqC8+d7VCS9vLNeA==",
+                t0120: "FlXetejb9XQZXK42rWdAbA==:u63lQ+P6W7ZlEzJeIcVKVA==",
+                t0121: "0PaM+yjwxfY6yvtW8IMfww==:9+oQPqAZvxqAm2edap7vqQ==",
+                t0122: "Yf3eeX86lFVaeg+rw+1gjA==:4kGpga/t8sWqVZP6gygkOSkQ41Zwtj1vqX2x2YFb/f52lGJcBYKFsrQp69rri9PtKkoTdDFxrAx3ucvSv+d27Q==",
+                t0123: "AR11nnNpcY3UKY0ayFBH+w==:gi90EdPGRup6HjZBCKLumg==",
+                t0124: "x20Qh3XDGjGXi7sxtciMCg==:VVprw0hyVh5/p9sUbLT3jSfGG+Zd7GwqYzwM7o+P1gHxJFTFifIN7K1wazLG1cJHm6XffNm17Cm+nIvhws+bPg==",
+                t0125: "EDWeRbYONyhtws2ywPX4xA==:49unBT05Wiw3Fk+Of136kg==",
+                t0126: "42V0ppHQs06V9/TcRytTyQ==:O+4Q0mOLdiRxCrnM1iGzNLhef2SLS8qgr9X5twr/2Gs=",
+                t0127: "timHYjrTuqobMiK8rqRE3g==:wxsbji7lFYrKM+wUWI8yuQ==",
+                t0128: "dvKEgOm8KTdPwChsGqrQWA==:cv18+Wu8Ze3TIbi7qAmI5XtxuQn0Gzvo5FbPcKi5JXwF885aJx6YzGZ3YQN0h1zsWPgNnTxCynF35Z7wje7XFQ==",
+                t0129: "GIcA2ovcbOeDIgYGZ7LYtg==:Gyzjwz0feJc5DuiG7onVN/zKh83KUbgPBLZcztbDVLA=",
+                t0130: "7RRKXDDpFv+MHyjTkJTPow==:YQVyHj9tdQctlqwvPjHYRg==",
+                t0131: "pr13lHwzm52xXrwJjsIzMg==:iT4VFbuiWVxp1y1wXurE0g==",
+                t0132: "hcu261cwcpC+CTffHhF7iw==:PZ5DluN/4BLXsE2zwLTYNw==",
+                t0133: "W8F7Z4kkX3h2EGoerZQyZg==:VRJ5QG6H1gNZbxw9krlJ5w==",
+                t0134: "gYCUCzsYoUbnmK620ZW1hA==:zDvCGFdae7rLxR5c5FyqhQ==",
+                t0135: "XAPpOWBQFsYOFk1vdl7+9A==:2yi2heQOn/pFnQRpRFWOiA==",
+                t0136: "JYY7OsVybh81Ctq9+sORMg==:G1FTF2YJGdb9CGM8BRYGgg==",
+                t0137: "9RZUW4EbDxQn80Dj3kMzuA==:HHQX4lzEPeADVu6ucP2KVA==",
+                t0138: "YKCJRJI62JS+SepO1HHEZw==:AE+IMxX3L6BKHHb59uH2RQfGXLbsa0N2n4sJQXDUDbB53pr4pYyqRQ7XnFaIJQ01TtC/y3/WoPQ4ZKG9PWu0oA8BcnhGxI0jpzogMmLCahTHQr6tWTkbDQ8c6qadB7hbdvAPq9597kDRLu1+uF5av9dS9dcG/Cf5bGXE9PUa9CbLeFflT7XImq7fSFpkdhpVh9z2T6c4Y2wrPL+tNiTClypmrxfCLQjN/ndHgTcu6Ph3aEL1avFuF2/M4chKGkZhMpiuqSri+ESRBcQf99gjfujmK/sAGaIyp/nlUZXSn3rHzqZBOk8fcKDel9HSJifH4oOtTdwxdxMBRQ7zOVw3bubnILMWguxjMK4KyjLgrhiFIwA2ob9172RFJcCsdm/NTGIGdeBykh9xMAtU1tfDNn4idbnrp0aaZnXQIgCmNSA=",
+                t0139: "CPCWr62LW8yQg8PB2F+jkg==:DgNgGngJ/p8FNW1OPj6QOA==",
+                t0140: "EtwRZdDGlmUoIQ7I+hs4zw==:kzsMnsWWgGW9QCnPYlVyFg==",
+                t0141: "bJbjPr7B2pOFRg2z0Y6NLQ==:e9v2hidfGVXLx46MDVmb6w==",
+                t0142: "X44XxdOtYEUhr5AZD+NDNA==:UvDUk0+XLVKmoh9OHRt1gQ==",
+                t0143: "i4Ch4IABYcJTsqWDNgm9Vw==:22HKnpp/kl0LSlZwkdrR4Q==",
+                t0144: "cwKDU2YQFM6bM8iH3aiLAg==:wufKHb5UNAaRhwU9PmJeaA==",
+                t0145: "hTWhQlVC2e7nTFBrRORqXA==:km3mJeSWAn1PwsPPwPeHwQ==",
+                t0146: "YYNCUpBYd4FG88QR4P2TaQ==:1Bkaylf9cpRS3MB/8C4nJw==",
+                t0147: "eXhQ0PCIyuZspP/ijo4kFg==:XuYhlCHE8JmBvgCKdrktgg==",
+                t0148: "UWd1Q/1/5tS9R5yDH5xmhg==:RBO/giJLV7Ynkh+zBo1X2A==",
+                t0149: "EVdz4wuklC5ZKJfB13+pBQ==:VJttOZ/jHshgjJrCm5iUdw==",
+                t0150: "/Q0gRq7fe7gkoxhUyYqNRA==:nZ/U70miYxQhqWUh4+uGjQ==",
+                t0151: "evpusNJDMJ1qq5npqU2fLA==:QnPTaspcZfX+IVnHiiyFdA==",
+                t0152: "zB8+mswlUayRvu9DtpMZvQ==:YSAGZjVCxGWUop6kRfWC0g==",
+                t0153: "sH/MPwoEFt9J5UCuG6zumQ==:nHBTJcJntkwujDhLXp4cbA==",
+                t0154: "ScNC+Ebjr71f5Wal+VmZQw==:BiK529lL3GwLFs/YRYBnSQ==",
+                t0155: "5F6+cS1ox9wIDEhIDIYfsQ==:4UV3O1cpL5MNvmUpcKWDkQ==",
+                t0156: "/hlXrl3WGg2L1bPF8E3ayA==:zcsSDrChtXde5WS83Qrg3Q==",
+                t0157: "SWH1ctmOrAIeCUgq8Ldojg==:9RcZbDEAzx2tXDUgdpTkRg==",
+                t0158: "SfXKT69TrHJPYoice7U4xg==:OCmk3k7Vw7oPkVrM0lcRMg==",
+                t0159: "JHHQonKO/uNmhYZUQo6XaQ==:IGDzhk6Fn9OvwyscaT6SSA==",
+                t0160: "XNwU/O6NTweTaTW+hFXmVA==:eQIowtMLNUOVkgBFJg6vCw==",
+                t0161: "YxD/cgbQWlr9Utxw5EPU1Q==:4ObFeC4U95QEdguX+4McZw==",
+                t0162: "uSLJw5p+LtWWl/YPHxPeHA==:sghKT24WhXnWbml+5J2+/A==",
+                t0163: "PIPr641ULD81Eghw1RdUDg==:milwS3F/a3kaVc7fpj70lA==",
+                t0164: "P2iOWLn9wYHPbMHGsrKfGA==:ToUculj3SoDymZ5tf9HVNw==",
+                t0165: "V6bZBRJ+L5tny9BXWnSE5Q==:a5RA/D/8Th0qHA9kS7qpAg==",
+                t0166: "eaMkvtxkhJ/+XUytJH9+rA==:KjNmu5zDqKH5SHMgObeotQ==",
+                t0167: "2ZEywDmCjrqdnEN6DEZ+mg==:xw7bhII6XBVpKYJCMOfgXw==",
+                t0168: "cdxm9bRfjYK+7wnwLpia2A==:93idianzCD8Nqw9Fl84ptg==",
+                t0169: "+rnnoaxxZRw5PHvDifS5lQ==:9832SiKB+fuoOp7ZyRs0SQ==",
+                t0170: "mZIHoKs2hmUVs3iNVVsAFA==:4mSq5NPOLdA+JLPiZ8j/qw==",
+                t0171: "Jaw8lHXNPM3sCbgF8HgNqw==:pjHAwMgh3gRJjSvsFUxP2Q==",
+                t0172: "SDyXzcWSEGRKofPknObXkg==:jTma9UHlsm6K3GVfuCsj5g==",
+                t0173: "g9QRuYvCSolEGWT7IDBqRw==:UajaDBD08rjIgKaTpEJm+g==",
+                t0174: "xYKw39Ng9ZWxWS6RtL/v0A==:ybKXKPASxd3DijI+R5bExw==",
+                t0175: "pFursRk2RC9B7/g3axA+VQ==:7pr/5QjJNsAZRG4x2uSKSg==",
+                t0176: "XT2TY/Q4o4J+fIbt2y7MFA==:9OHouxEvleVkH91DWaELCg==",
+                t0177: "6/cqpxs6Vog8xFuP07lFTg==:DrjEnf01FHMdpGO0FzB9XQ==",
+                t0178: "MaqlvmU9icXjRYC1AJcMpw==:QrlsTqKgdvvDJ5mbwOsLtQ==",
+                t0179: "9U+0Hif9VZGLFBwu0cDeSw==:UHzt58SHB4bSQoN6yYeeOQ==",
+                t0180: "57/akWiDs/jPBTUI+HOltA==:Y+HXf5CpcLiCnrpbazmAoA==",
+                t0181: "CfPgVtWqAG0WqrQKRDHlkA==:4nMSKnmvWd3KTjbBIUCDAQ==",
+                t0182: "+veEUkAGNcfe1qa3Bx3oWg==:47u8LIjDLjZgnq6AkLfhjA==",
+                t0183: "E4dwC1N7TZmzTMInxaPU9w==:xXds6fOIyFBrK4n/7FUDJA==",
+                t0184: "cdgmNwt5/+ZvxiXbBy7Bxg==:hTs4g4P04HNNXgTw9/giuQ==",
+                t0185: "3mluzKwqGvK8H8CnVETE2g==:xVE++e0rjk0shPHDz9CNng==",
+                t0186: "mocqQamTicRCnc2QuCClnQ==:nwgdTLdyjmuzoyRonNte2g==",
+                t0187: "dgkupZqKwduGPf530Mvxew==:Tgvyj6h5CZKw+zg/GrC2Bg==",
+                t0188: "kOaSIHhCq8Hs5g0rzdMjMQ==:e7Zciqc3jBI4eT0uozQ1jQ==",
+                t0189: "ZJyeSLH2XZf6UzCGxB+Frw==:2VYVOCvzpxFYrwNTfNX7XQ==",
+                t0190: "NV3T+7KprJd9KWZoX/6sig==:Pn0NnR36Ip7Q8LR9zkoYmQ==",
+                t0191: "eh6Op/LBWw96yUbpyjj6Zg==:jOa93QP9N8n4ufdy4SmD2w==",
+                t0192: "fkLbNXW3XyLKFB5rrJbnbg==:+JMI0toc/D6UQ+4r7r8+Ow==",
+                t0193: "tndwDZLK+RMfvegHTiridQ==:/MBka3BG9FreEcDssdLGew==",
+                t0194: "j5J1OlCtneaUiHMx28LZ4A==:MRUvOzmLuHcyPxbgnnpl5A==",
+                t0195: "vYJxy3qQ0kIYUHSw4pijWw==:AzrR8dicko0dwqX5tIOIyA==",
+                t0196: "JMNK4DGm+A9vOKaKZTcC5g==:dXurbOvkygDsyBTQEQm+5Q==",
+                t0197: "fjTvDbOQGc7SQjJtdF615w==:tOBBeCVwgDXXBMW7t/zO6g==",
+                t0198: "fpAHRKcqNLwt3veA9m5DXw==:oqIjWEwtNHwBpgM7aJQpfQ==",
+                t0199: "f+WAUuv49KO4qOAVDVlvdA==:EqpfUP04+0mXf5SfORZ6WQ==",
+                t0200: "otVzDsa3Wz3S2YnXhk1rDQ==:5aaQsjb3NWWkCsSjGveptQ==",
+                t0201: "fov1LsjR7SSoqOhyXmXkeA==:3RmFIyVTST255Trs6buFEw==",
+                t0202: "SoNbhSJpCL7w9NlWMeDmrg==:5lJzvm8yscLPiYziPdMu0A==",
+                t0203: "PJczwx+BU2Aj5xMs2Paw7g==:81BeppJa6BvPPQbMRY8oeA==",
+                t0204: "2BVvlwqRwF19lRUa7GNQjw==:XculSeI9iFfSupCaGXLg0A==",
+                t0205: "Cbgn7+9f4CcWBLMSeu+t7Q==:25tYzaOV0ncKcy+HMQxxtg==",
+                t0206: "dCsHzESlcfbJgOYL2+ykvg==:r+H++uB+3KARXWZOovcruw==",
+                t0207: "SzAgeeUAXFnADijYKO202A==:Zi74hT7rRUVakWrEOqxSVg==",
+                t0208: "t8A4Wide/9cR9sF0ME5w8A==:WXNESBsVGUGP3//Za0YPRQ==",
+                t0209: "vzH8mZtaNt8OXM1cKfXqUw==:ZQoiRAlyFeUOCWgJduA48Q==",
+                t0210: "HgZWpprj9d3NF5f+A+8sKw==:Sw82a3Mzqfcs73fsDYnFJA==",
+                t0211: "kJ80NrczVhcH0Wj1Fem5PA==:O6nV2MxM5a9EGWSai2sRWQ==",
+                t0212: "PubaLowp5odeaFWyEXGcag==:l1uP6TnbkKCEQHoav2G7QQ==",
+                t0213: "DJOl9BsmWjp1Bu9nXD/JxA==:j+1IS9FHggYKJwM+KtxKpg==",
+                t0214: "ujdExIWh7/EJ+O1JBLVf7w==:RtQwiBZLjGw2dYN+hV/sMw==",
+                t0215: "fB+ayw1ga2754Ru5p7BsiA==:ZqvmqCwPbPwNaRpSpj5Q5w==",
+                t0216: "SqOI1Eo0ibFGrzoMaeyByA==:YBpGFXwdECtHxTHjRDufOA==",
+                t0217: "mdEQkgs1Rpl9IAFzdNFA5w==:M6v6a3+bmgIpykxKO2KYqQ==",
+                t0218: "wHYZ1DRifXmF7/XTe7WK+A==:82b6ROvRm9SE+vv17P2FcA==",
+                t0219: "gOeELasGXvtVA+uyohlE6g==:OoQzCnpu737m4Dr7ho3cDzMmp5RstfovfQrRQj3U9qI=",
+                t0220: "ZhwDrTb6B5Bkj86+H/iSpg==:IczEQ8bQLySdQblj3+SPvCnjvuxsVqd++WEsYZxMgsDOp7EYnRarXaUM9dJieR6Y",
+                t0221: "1U8zsQpdFysA9A3xfcrLgQ==:vaAAgT6VqEOAWlUpEn5gEw=="
+            };
+
+            function w() {
+                if (window.__cryptoFillTexts) {
+                    var w = t;
+                    window.__PERMANENT_DOMAIN__ && (w = Object.assign({}, t, {
+                        t0002: "__PERMANENT_DOMAIN__"
+                    })), window.__cryptoFillTexts(w, {
+                        __PERMANENT_DOMAIN__: window.__PERMANENT_DOMAIN__
+                    })
+                }
+            }
+            "loading" === document.readyState ? document.addEventListener("DOMContentLoaded", w) : w()
+        }();
+    </script>
+</body>
+
+</html>

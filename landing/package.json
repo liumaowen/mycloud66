@@ -1,0 +1,17 @@
+{
+  "name": "shunle-landing",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Encrypted landing page builder for the app promo page",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build:dist": "node scripts/build.js --no-root-copy",
+    "verify": "node scripts/verify.js",
+    "verify:offline": "node scripts/verify.js --no-net",
+    "import": "node scripts/import-original.js",
+    "import:apply": "node scripts/import-original.js --apply",
+    "categories": "node scripts/import-categories.js",
+    "preview": "node scripts/preview.js",
+    "refresh": "node scripts/import-original.js --apply && node scripts/import-categories.js && node scripts/build.js && node scripts/verify.js"
+  }
+}
