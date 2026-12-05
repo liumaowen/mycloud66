@@ -3,8 +3,8 @@
  * Build the encrypted landing page.
  *
  * Reads: content/texts.json, content/sections.json, content/categories.json, content/site.json,
- *        logo.png, covers/ (optional local images), template/index.html
- * Writes: dist/index.html + dist/logo.png + dist/covers/*.js
+ *        favicon.png, covers/ (optional local images), template/index.html
+ * Writes: dist/index.html + dist/favicon.png + dist/covers/*.js
  *         and a convenience copy at ../shunle_landing_encrypted.html
  *
  * Every string is AES-256-CBC encrypted at build time; the shipped HTML contains
@@ -20,7 +20,7 @@ const crypto = require('crypto');
 
 const ROOT = path.join(__dirname, '..');
 const CONTENT = path.join(ROOT, 'content');
-const LOGO = path.join(ROOT, 'logo.png');
+const LOGO = path.join(ROOT, 'favicon.png');
 const COVERS_SRC = path.join(ROOT, 'covers');
 const DIST = path.join(ROOT, 'dist');
 const TEMPLATE = path.join(ROOT, 'template', 'index.html');
@@ -155,7 +155,7 @@ function main() {
   }
 
   // ---------- assets ----------
-  fs.copyFileSync(LOGO, path.join(DIST, 'logo.png'));
+  fs.copyFileSync(LOGO, path.join(DIST, 'favicon.png'));
 
   // ---------- write ----------
   const outFile = path.join(DIST, 'index.html');

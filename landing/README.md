@@ -12,7 +12,7 @@ landing/
 │  ├─ sections.json         分区 + 视频条目 + 封面 + 三个角标
 │  ├─ categories.json       分类词（首页九宫格，取原版 #tagAd 的 14 个）
 │  └─ site.json             跳转地址 / 版本接口 / APK 兜底地址
-├─ logo.png                 站内 logo
+├─ favicon.png                 站内 favicon
 ├─ covers/                  本地封面原图（可选，构建时自动加密）
 ├─ template/index.html      页面骨架，用 {{brand}} 这类占位符引用文案
 ├─ scripts/
@@ -25,7 +25,7 @@ landing/
    ├─ index.html            约 49 KB
    ├─ index.html.gz         预压缩副本（20 KB，给支持 gzip_static 的服务器）
    ├─ index.html.br         预压缩副本（18 KB，给支持 brotli_static 的服务器）
-   ├─ logo.png
+   ├─ favicon.png
    └─ covers/*.js           本地封面的密文（有本地图时才出现）
 ```
 
