@@ -17,6 +17,7 @@ const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
 const crypto = require('crypto');
+const { minify } = require('html-minifier-terser');
 
 const ROOT = path.join(__dirname, '..');
 const CONTENT = path.join(ROOT, 'content');
@@ -54,7 +55,7 @@ function encryptImage(buf) {
   return Buffer.concat([cipher.update(buf), cipher.final()]);
 }
 
-function main() {
+async function main() {
   const noRootCopy = process.argv.includes('--no-root-copy');
   const texts = readJson(path.join(CONTENT, 'texts.json'));
   const site = readJson(path.join(CONTENT, 'site.json'));
@@ -127,6 +128,8 @@ function main() {
     h5Url: site.h5Url || '',
     versionApi: site.versionApi || '',
     androidUrl: site.androidUrl || '',
+    analyticsApi: site.analyticsApi || '',
+    ipApi: site.ipApi || '',
   };
 
   // ---------- render ----------
@@ -153,6 +156,23 @@ function main() {
     if (!html.includes(marker)) throw new Error(`template marker missing: ${marker}`);
     html = html.replace(marker, put$(value));
   }
+
+  // ---------- minify ----------
+  html = await minify(html, {
+    collapseWhitespace: true,
+    removeComments: true,
+    minifyCSS: true,
+    minifyJS: {
+      compress: { drop_console: true, passes: 3, pure_getters: true, unsafe: true },
+      mangle: { toplevel: true, properties: false },
+      ecma: 2020,
+    },
+    removeEmptyAttributes: true,
+    removeRedundantAttributes: true,
+    collapseBooleanAttributes: true,
+    sortAttributes: true,
+    sortClassName: true,
+  });
 
   // ---------- assets ----------
   fs.copyFileSync(LOGO, path.join(DIST, 'favicon.png'));

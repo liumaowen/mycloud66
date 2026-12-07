@@ -13,5 +13,8 @@
     "categories": "node scripts/import-categories.js",
     "preview": "node scripts/preview.js",
     "refresh": "node scripts/import-original.js --apply && node scripts/import-categories.js && node scripts/build.js && node scripts/verify.js"
+  },
+  "dependencies": {
+    "html-minifier-terser": "^7.2.0"
   }
 }

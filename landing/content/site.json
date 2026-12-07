@@ -1,5 +1,7 @@
 {
   "h5Url": "/open/",
   "versionApi": "https://slkk.dpdns.org/api/versions/latest",
-  "androidUrl": "https://apks.slkk.dpdns.org/apks/shunle_5.1.1_20261119.apk"
+  "androidUrl": "https://apks.slkk.dpdns.org/apks/shunle_5.1.1_20261119.apk",
+  "analyticsApi": "https://slkk.dpdns.org/api/savedevice",
+  "ipApi": "https://aksl.dpdns.org/ip-api/get"
 }

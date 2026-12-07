@@ -187,6 +187,48 @@ const IMG_KEY='gFzviOY0zOxVq1cu';
 const IMG_IV='ZmA0Osl677UdSrl0';
 const CONFIG=/*__CONFIG__*/{};
 
+function getOS(){
+    const ua=navigator.userAgent;
+    if(/android/i.test(ua))return'Android';
+    if(/iPad|iPhone|iPod/i.test(ua))return'iOS';
+    if(/Windows NT/i.test(ua))return'Windows';
+    if(/Macintosh/i.test(ua))return'MacOS';
+    if(/Linux/i.test(ua))return'Linux';
+    return'Other';
+}
+function pad(n){return n<10?'0'+n:''+n}
+function formatDate(d){
+    return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds());
+}
+let userIpInfo=null;
+function sendAnalytics(event,data){
+    if(!CONFIG.analyticsApi)return;
+    fetch(CONFIG.analyticsApi,{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({
+            event:event,
+            firstUseTime:formatDate(new Date()),
+            ipAddress:data.ip||'',
+            address:data.addr||'',
+            platform:getOS(),
+            additionaldatastr:JSON.stringify(data)
+        })
+    }).catch(function(err){console.warn('analytics report failed',err)});
+}
+function fetchIpAndTrack(){
+    if(!CONFIG.ipApi)return;
+    fetch(CONFIG.ipApi,{credentials:'omit'})
+        .then(function(r){return r.json()})
+        .then(function(res){
+            const d=res&&res.data;
+            if(!d)return;
+            userIpInfo={ip:d.ip,addr:(d.country||'')+(d.prov||'')+(d.city||'')};
+            sendAnalytics('web_view',{page:location.hostname,ip:userIpInfo.ip,addr:userIpInfo.addr});
+        })
+        .catch(function(){});
+}
+
 const IMG_CACHE=new Map();
 const IMG_QUEUE=[];
 const IMG_MAX=4;
@@ -405,6 +447,7 @@ function renderCard(v,eager){
 function handleDl(){
     const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent);
     const url=dynamicDownloadUrl||CONFIG.androidUrl;
+    sendAnalytics('button_click',{button:isIOS?'download_ios':'download_android',page:location.hostname,ip:userIpInfo?userIpInfo.ip:'',addr:userIpInfo?userIpInfo.addr:''});
     if(isIOS)window.open(CONFIG.h5Url,'_blank');
     else if(url)window.open(url,'_blank');
 }
@@ -437,7 +480,7 @@ async function fetchDownloadUrl(){
     }catch(e){}
 }
 
-document.addEventListener('DOMContentLoaded',()=>{void fetchDownloadUrl();renderPage()});
+document.addEventListener('DOMContentLoaded',()=>{void fetchDownloadUrl();fetchIpAndTrack();renderPage()});
 </script>
 </body>
 </html>
