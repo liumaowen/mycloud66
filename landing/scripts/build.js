@@ -164,7 +164,13 @@ async function main() {
     minifyCSS: true,
     minifyJS: {
       compress: { drop_console: true, passes: 3, pure_getters: true, unsafe: true },
-      mangle: { toplevel: true, properties: false },
+      // NOTE: toplevel must stay false. html-minifier-terser minifies each
+      // <script> block independently, so top-level mangling renames the
+      // cross-script payload globals (__MAP__/__D__/__C__) in the first block
+      // while the second block still references them by name — which also
+      // collides with its own `const t` and throws
+      // "Identifier 't' has already been declared", leaving the page blank.
+      mangle: { toplevel: false, properties: false },
       ecma: 2020,
     },
     removeEmptyAttributes: true,
