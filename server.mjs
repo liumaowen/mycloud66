@@ -28,7 +28,8 @@ const EDGE_TAG = process.env.EDGE_TAG || 'altare';
 const UA_MOBILE =
   'Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36';
 
-const CORS = {
+// 改成：平台已自带 CORS 时，设环境变量 DISABLE_APP_CORS=1 关闭应用层
+const CORS = process.env.DISABLE_APP_CORS === '1' ? {} : {
   'access-control-allow-origin': '*',
   'access-control-allow-methods': 'GET, HEAD, POST, OPTIONS',
   'access-control-allow-headers': '*',
